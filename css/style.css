@@ -953,3 +953,32 @@
 
             z-index: 9999;
             }
+
+
+/* ================= HEADER ACTIONS & HOME ICON ================= */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.home-icon-btn {
+    background: #123f77;
+    color: #fff;
+    border: none;
+    padding: 12px 16px;
+    font-size: 18px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.home-icon-btn:hover {
+    background: #0d3a6b;
+    color: #fff;
+    transform: translateY(-1px);
+}
