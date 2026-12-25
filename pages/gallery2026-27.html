@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TGS Gallery 2025-2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Poppins, sans-serif;
+    color:#fff;
+    background:url("/images/2026-27-hero.jpg") center/cover fixed no-repeat;
+    overflow-x:hidden;
+}
+
+/* BLUR OVERLAY */
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    backdrop-filter: blur(20px);
+    background:rgba(0,0,0,0.65);
+    z-index:-1;
+}
+
+/* ===== HEADER ===== */
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+    background:rgba(0,0,0,0.5);
+    z-index:999;
+}
+
+.header img{
+    height:80px;
+    width:auto;
+    object-fit:contain;
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+/* .nav a:hover{
+    color:#00c3ff;
+} */
+
+/* ===== HERO ===== */
+.hero{
+    height:500px;
+    background:url("/images/2026-27-hero.jpg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:100px;   /* ðŸ”¥ match header */
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:300;
+    letter-spacing:5px;
+    margin:0;
+}
+
+/* ===== SECTION ===== */
+.section{
+    padding:60px 50px;
+}
+
+.section-title{
+    display:inline-block;
+    background:#000;
+    padding:10px 16px;
+    font-size:22px;
+    margin-bottom:25px;
+    border-left:4px solid #00c3ff;
+}
+
+/* ===== GALLERY ===== */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+    gap:15px;
+}
+
+/* IMAGE FIX (MAIN CHANGE 🔥) */
+.gallery img{
+    width:100%;
+    aspect-ratio:4/3;     /* uniform size */
+    object-fit:cover;     /* clean crop */
+    border-radius:8px;
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    cursor:pointer;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.95);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:80%;
+    border-radius:10px;
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:40px;
+    cursor:pointer;
+}
+
+.navbtn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:50px;
+    cursor:pointer;
+    padding:20px;
+    color:#fff;
+}
+
+.prev{left:0;}
+.next{right:0;}
+
+/* ===== TABLET ===== */
+@media (max-width:991px){
+
+.header{
+    height:75px;
+    padding:0 15px;
+}
+
+.header img{
+    height:55px;
+}
+
+.nav{
+    gap:12px;
+}
+
+.nav a{
+    font-size:13px;
+}
+
+.hero{
+    height:300px;
+    margin-top:75px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.section{
+    padding:40px 20px;
+}
+
+.gallery{
+    grid-template-columns:repeat(auto-fit, minmax(140px, 1fr));
+}
+
+}
+
+/* ===== MOBILE ===== */
+@media (max-width:640px){
+
+.header{
+    height:65px;
+}
+
+.header img{
+    height:45px;
+}
+
+.nav{
+    gap:8px;
+}
+
+.nav a{
+    font-size:11px;
+}
+
+.hero{
+    height:220px;
+    margin-top:65px;
+}
+
+.hero h1{
+    font-size:24px;
+}
+
+.section{
+    padding:30px 15px;
+}
+
+.section-title{
+    font-size:18px;
+}
+
+.gallery{
+    grid-template-columns:repeat(auto-fit, minmax(120px, 1fr));
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <img src="/images/tgs-logo-260x260px-1-1.png">
+    <div class="nav">
+        <a href="/pages/gallery2026-27.html">2026-2027</a>
+        <a href="/pages/gallery.html">2025-2026</a>
+        <a href="/pages/gallery24-25.html">2024-2025</a>
+        <a href="">─</a>
+        <a href="/index.html">HOME</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>2026-2027</h1>
+</div>
+
+<!-- ===== SECTION TEMPLATE ===== -->
+
+<div class="section">
+    <div class="section-title">Smart Classroom Annual Award 2026</div>
+    <div class="gallery">
+        <img src="/images/TGS-SmartClassroomAnnualAward2026-1.jpg">
+        <img src="/images/TGS-SmartClassroomAnnualAward2026-2.jpg">
+        <img src="/images/TGS-SmartClassroomAnnualAward2026-3.jpg">
+        <img src="/images/TGS-SmartClassroomAnnualAward2026-4.jpg">
+        <img src="/images/TGS-SmartClassroomAnnualAward2026-5.jpg">
+    </div>
+</div>
+
+
+<div class="section">
+    <div class="section-title">TASTY TINGLES 2026</div>
+    <div class="gallery">
+        <img src="/images/TASTYTINGLES2026-1.jpg">
+        <img src="/images/TASTYTINGLES2026-2.jpg">
+        <img src="/images/TASTYTINGLES2026-3.jpg">
+        <img src="/images/TASTYTINGLES2026-4.jpg">
+        <img src="/images/TASTYTINGLES2026-5.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">SUMMER FUN DAY 2026</div>
+    <div class="gallery">
+        <img src="/images/TGS-SummerFunDay2026-1.jpg">
+        <img src="/images/TGS-SummerFunDay2026-2.jpg">
+        <img src="/images/TGS-SummerFunDay2026-3.jpg">
+        <img src="/images/TGS-SummerFunDay2026-4.jpg">
+        <img src="/images/TGS-SummerFunDay2026-5.jpg">
+    </div>
+</div>
+
+
+<div class="section">
+    <div class="section-title">MOTHER'S DAY</div>
+    <div class="gallery">
+        <img src="/images/MOTHERSDAY2026-1.jpg">
+        <img src="/images/MOTHERSDAY2026-2.jpg">
+        <img src="/images/MOTHERSDAY2026-3.jpg">
+        <img src="/images/MOTHERSDAY2026-4.jpg">
+        <img src="/images/MOTHERSDAY2026-5.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">VEGETABLE SANDWICH PARTY</div>
+    <div class="gallery">
+        <img src="/images/SANDWICH-1.jpg">
+        <img src="/images/SANDWICH-2.jpg">
+        <img src="/images/SANDWICH-3.jpg">
+        <img src="/images/SANDWICH-4.jpg">
+        <img src="/images/SANDWICH-5.jpg">
+    </div>
+</div>
+
+
+<div class="section">
+    <div class="section-title">BRAIN BLITZ</div>
+    <div class="gallery">
+        <img src="/images/BrainBlitz2026-1.jpg">
+        <img src="/images/BrainBlitz2026-3.jpg">
+        <img src="/images/BrainBlitz2026-2.jpg">
+        <img src="/images/BrainBlitz2026-4.jpg">
+        <img src="/images/BrainBlitz2026-5.jpg">
+    </div>
+</div>
+
+
+<div class="section">
+    <div class="section-title">FRUIT SALAD PARTY</div>
+    <div class="gallery">
+        <img src="/images/FruitSaladParty 2026-1.jpg">
+        <img src="/images/FruitSaladParty 2026-2.jpg">
+        <img src="/images/FruitSaladParty 2026-3.jpg">
+        <img src="/images/FruitSaladParty 2026-4.jpg">
+        <img src="/images/FruitSaladParty 2026-5.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">INVESTITURE CEREMONY</div>
+    <div class="gallery">
+        <img src="/images/Investiture Ceremony 2026-1.jpg">
+        <img src="/images/Investiture Ceremony 2026-2.jpg">
+        <img src="/images/Investiture Ceremony 2026-3.jpg">
+        <img src="/images/Investiture Ceremony 2026-4.jpg">
+        <img src="/images/Investiture Ceremony 2026-5.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">EARTH DAY</div>
+    <div class="gallery">
+        <img src="/images/EarthDay2026-1.jpg">
+        <img src="/images/EarthDay2026-2.jpg">
+        <img src="/images/EarthDay2026-3.jpg">
+        <img src="/images/EarthDay2026-4.jpg">
+        <img src="/images/EarthDay2026-5.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">CLAY MODELLING</div>
+    <div class="gallery">
+        <img src="/images/Claymodelling2026-27-1.jpg">
+        <img src="/images/Claymodelling2026-27-2.jpg">
+        <img src="/images/Claymodelling2026-27-3.jpg">
+        <img src="/images/Claymodelling2026-27-4.jpg">
+        <img src="/images/Claymodelling2026-27-5.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">STUDENT COUNCIL ELECTION</div>
+    <div class="gallery">
+        <img src="/images/StudentCouncilElection2026-27-1.jpg">
+        <img src="/images/StudentCouncilElection2026-27-2.jpg">
+        <img src="/images/StudentCouncilElection2026-27-3.jpg">
+        <img src="/images/StudentCouncilElection2026-27-4.jpg">
+        <img src="/images/StudentCouncilElection2026-27-5.jpg">
+    </div>
+</div>
+
+</div>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeBox()">&times;</span>
+    <span class="navbtn prev" onclick="prev()">&#10094;</span>
+    <img id="light-img">
+    <span class="navbtn next" onclick="next()">&#10095;</span>
+</div>
+
+<script>
+
+const imgs = document.querySelectorAll(".gallery img");
+const box = document.getElementById("lightbox");
+const big = document.getElementById("light-img");
+
+let i = 0;
+
+imgs.forEach((img,index)=>{
+    img.onclick = ()=>{
+        i=index;
+        show();
+        box.style.display="flex";
+    }
+});
+
+function show(){ big.src = imgs[i].src; }
+
+function next(){ i=(i+1)%imgs.length; show(); }
+function prev(){ i=(i-1+imgs.length)%imgs.length; show(); }
+
+function closeBox(){ box.style.display="none"; }
+
+</script>
+
+<script>
+document.querySelectorAll("img").forEach(img=>{
+    img.setAttribute("loading","lazy");
+});
+</script>
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admissions - TGS</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../../css/index.css">
+
+<style>
+
+body{
+    margin:0;
+    background:#e6e6e6;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align:center;
+}
+
+/* WRAPPER */
+.page-container{
+    padding-top:140px;
+    padding-bottom:80px;
+}
+
+/* TITLE */
+.main-title{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:14px;
+    max-width:600px;
+    margin:0 auto 30px;
+    line-height:1.6;
+}
+
+.line{
+    width:60px;
+    height:3px;
+    background:#8b1e1e;
+    margin:10px auto 40px;
+}
+
+/* IMAGE GRID */
+.courses{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* IMAGE STYLE */
+.courses a{
+    display:block;
+}
+
+.courses img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:4px;
+    transition:0.3s;
+}
+
+.courses img:hover{
+    transform:scale(1.05);
+}
+
+/* MOBILE */
+@media (max-width:768px){
+
+    .courses{
+        gap:20px;
+    }
+
+    .courses img{
+        width:140px;
+        height:140px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="page-container">
+
+    <h2 class="main-title">Welcome to Trinity Global School</h2>
+
+    <p class="subtitle">
+    “We are an academic residential school committed to nurturing students and scholars 
+    in a holistic learning environment that fosters knowledge, discipline, and excellence.”
+    </p>
+
+    <div class="line"></div>
+
+    <div class="courses">
+
+        <!-- 1 -->
+        <a href="mont_to_viii.html" target="_blank">
+            <img src="../../assets/img/admission/montessori.jpeg" alt="Montessori">
+        </a>
+
+        <!-- 2 -->
+        <a href="grade8withjeeneet.html">
+            <img src="../../assets/img/admission/grade-8.jpeg" alt="Grade 8">
+        </a>
+
+        <!-- 3 -->
+        <a href="Grade_xi-xii_pcm&pcb.html" target="_blank">
+            <img src="../../assets/img/admission/grade-11.jpeg" alt="Grade 11">
+        </a>
+
+        <!-- 4 -->
+        <a href="commerce_and_humanities.html">
+            <img src="../../assets/img/admission/commerce.jpeg" alt="Commerce">
+        </a>
+
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../../js/include.js"></script>
+
+</body>
+</html>

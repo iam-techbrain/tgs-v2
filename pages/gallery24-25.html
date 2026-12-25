@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TGS Gallery 2025-2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Poppins, sans-serif;
+    color:#fff;
+    background:url("/images/ethos1-scaled.jpg") center/cover fixed no-repeat;
+    overflow-x:hidden;
+}
+
+/* BLUR OVERLAY */
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    backdrop-filter: blur(20px);
+    background:rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* ===== HEADER ===== */
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100px;              /* 🔥 balanced height */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+    background:rgba(0,0,0,0.35);
+    z-index:999;
+}
+
+/* LOGO FIX */
+.header img{
+    height:80px;               /* 🔥 FIXED (131 नहीं) */
+    width:auto;
+    object-fit:contain;
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:500px;
+    background:url("/images/ethos3-scaled.jpg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:100px;   /* 🔥 match header */
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:300;
+    letter-spacing:5px;
+    margin:0;
+}
+
+/* ===== SECTION ===== */
+.section{
+    padding:60px 50px;
+}
+
+.section-title{
+    display:inline-block;
+    background:#000;
+    padding:8px 14px;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+/* ===== GALLERY ===== */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(110px, 1fr));
+    gap:10px;
+}
+
+.gallery img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+    border-radius:4px;
+    display:block;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.95);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:80%;
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:40px;
+    cursor:pointer;
+}
+
+.navbtn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:50px;
+    cursor:pointer;
+    padding:20px;
+}
+
+.prev{left:0;}
+.next{right:0;}
+
+/* ===== TABLET ===== */
+@media (max-width:991px){
+
+.header{
+    height:80px;
+    padding:0 15px;
+}
+
+.header img{
+    height:55px;
+}
+
+.nav{
+    gap:12px;
+}
+
+.nav a{
+    font-size:13px;
+}
+
+.hero{
+    height:360px;
+    margin-top:80px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+}
+
+/* ===== MOBILE ===== */
+@media (max-width:640px){
+
+.header{
+    height:70px;
+}
+
+.header img{
+    height:45px;
+}
+
+.nav{
+    gap:8px;
+}
+
+.nav a{
+    font-size:11px;
+}
+
+.hero{
+    height:260px;
+    margin-top:70px;
+}
+
+.hero h1{
+    font-size:26px;
+}
+
+.section{
+    padding:30px 15px;
+}
+
+.section-title{
+    font-size:18px;
+}
+
+.gallery{
+    grid-template-columns:repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.gallery img{
+    height:75px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <img src="/images/tgs-logo-260x260px-1-1.png">
+    <div class="nav">
+        <a href="/pages/gallery2026-27.html">2026-2027</a>
+        <a href="/pages/gallery.html">2025-2026</a>
+        <a href="#">2024-2025</a>
+        <a href="/index.html">HOME</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>2024-2025</h1>
+</div>
+
+<!-- ===== SECTION TEMPLATE ===== -->
+
+<div class="section">
+    <div class="section-title">MONT – MOTHER’S DAY CELEBRATION</div>
+    <div class="gallery">
+        <img src="/images/2.Mont-Mother_s-Day-Activity-@-TGS-CBSE-School-scaled-1.jpg">
+        <img src="/images/3.Mont-Mother_s-Day-Activity-@-TGS-Montessori-Admissions-Patna-scaled-1.jpg">
+        <img src="/images/4.Mont-Mother_s-Day-Activity-@-TGS-Montessori-School-near-me-scaled-1.jpg">
+        <img src="/images/5.Mont-Mother_s-Day-Activity-@-TGS-Best-KG-school-scaled-1.jpg">
+        <img src="/images/6.Mont-Mother_s-Day-Activity-@-TGS-Top-Schools-In-Patna-scaled-1.jpg">
+        <img src="/images/7.Mont-Mother_s-Day-Activity-@-TGS-Top-Schools-In-Patna-Cbse-scaled-1.jpg">
+        <img src="/images/8.Mont-Mother_s-Day-Activity-@-TGS-Top-10-Schools-In-Patna-City-scaled-1.jpg">
+        <img src="/images/9.Mont-Mother_s-Day-Activity-@-TGS-Top-10-School-In-Patna-Bihar-scaled-1.jpg">
+        <img src="/images/10.Mont-Mother_s-Day-Activity-@-TGS-Top-Ten-School-In-Patna-Bihar-scaled-1.jpg">
+        <img src="/images/11.Mont-Mother_s-Day-Activity-@-TGS-No.-1-CBSE-school-in-Patna-scaled-1.jpg">
+       
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">MONT – FRUIT SALAD PARTY</div>
+    <div class="gallery">
+        <img src="/images/3.Mont-Fruit-Salad-Activity-@TGS-Best-CBSE-ranked-School-in-Patna-2024-scaled-1.jpg">
+        <img src="/images/4.Mont-Fruit-Salad-Activity-@TGS-Top-Ranked-CBSE-school-In-patna-for-2024-scaled-1.jpg">
+        <img src="/images/5.Mont-Fruit-Salad-Activity-@TGS-Top-Ranked-CBSE-School-In-patna-for-2024-scaled-1.jpg">
+        <img src="/images/6.Mont-Fruit-Salad-Activity-@TGS-Best-CBSE-school-In-patan-with-Extra-curricular-activities-scaled-1.jpg">
+        <img src="/images/7.Mont-Fruit-Salad-Activity-@TGS-CBSE-school-In-patna-city-scaled-1.jpg">
+        <img src="/images/8.Mont-Fruit-Salad-Activity-@TGS-Best-CBSE-school-In-patna-city-scaled-1.jpg">
+        <img src="/images/13.Mont-Fruit-Salad-Activity-@TGS-School-In-patna-city-scaled-1.jpg">
+        <img src="/images/15.Mont-Fruit-Salad-Activity-@TGS-CBSE-school-with-Hostel-Facilities-for-girls-scaled-1.jpg">
+        <img src="/images/16.Mont-Fruit-Salad-Activity-@TGS-School-for-girls-in-Bihar-scaled-1.jpg">
+        <img src="/images/18.Mont-Fruit-Salad-Activity-@TGS-Top-CBSE-school-In-Bihar-scaled-1.jpg">
+        
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">INVESTITURE CEREMONY</div>
+    <div class="gallery">
+        <img src="/images/1.Investiture-Ceremony-@TGS-Cbse-School-In-Patna-scaled-1.jpg">
+        <img src="/images/2.Investiture-Ceremony-@TGS-Best-School-In-Patna-Cbse-scaled-2.jpg">
+        <img src="/images/3.Investiture-Ceremony-@TGS-Top-School-In-Patna-scaled-1.jpg">
+        <img src="/images/4.Investiture-Ceremony-@TGS-Best-School-In-Patna-scaled-1.jpg">
+        <img src="/images/5.Investiture-Ceremony-@TGS-Best-School-In-Patna-For-Nursery-scaled-1.jpg">
+        <img src="/images/6.Investiture-Ceremony-@TGS-Top-10-Schools-In-Patna-2024-scaled-1.jpg">
+        <img src="/images/7.Investiture-Ceremony-@TGS-Top-5-Cbse-School-In-Patna-scaled-1.jpg">
+        <img src="/images/8.Investiture-Ceremony-@TGS-School-Admission-Online-In-Patna-scaled-1.jpg">
+        <img src="/images/9.Investiture-Ceremony-@TGS-Admission-In-Patna-School-scaled-1.jpg">
+        <img src="/images/10.Investiture-Ceremony-@TGS-Best-School-In-Patna-Bihar-scaled-1.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">EARTH DAY</div>
+    <div class="gallery">
+        <img src="/images/10.Earth-Day-Awareness-@TGS-School-In-Patna-scaled-1.jpg">
+        <img src="/images/11.Earth-Day-Awareness-@TGS-School-In-Patna-Bihar-scaled-1.jpg">
+        <img src="/images/12.Earth-Day-Awareness-@TGS-School-Admission-2024-In-Patna-scaled-1.jpg">
+        <img src="/images/13.Earth-Day-Awareness-@TGS-CBSE-School-Admission-In-Patna-scaled-2.jpg">
+        <img src="/images/14.Earth-Day-Awareness-@TGS-School-In-Patna-Cbse-scaled-1.jpg">
+        <img src="/images/15.Earth-Day-Awareness-@TGS-School-Admission-Patna-scaled-1.jpg">
+        <img src="/images/16.Earth-Day-Awareness-@TGS-Best-School-In-Patna-City-scaled-1.jpg">
+        <img src="/images/17.Earth-Day-Awareness-@TGS-International-School-In-Patna-scaled-1.jpg">
+        <img src="/images/18.Earth-Day-Awareness-@TGS-Top-School-In-Patna-City-scaled-1.jpg">
+        <img src="/images/19.Earth-Day-Awareness-@TGS-Top-Schools-In-Patna-City-scaled-1.jpg">
+    </div>
+</div>
+
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeBox()">&times;</span>
+    <span class="navbtn prev" onclick="prev()">&#10094;</span>
+    <img id="light-img">
+    <span class="navbtn next" onclick="next()">&#10095;</span>
+</div>
+
+<script>
+
+const imgs = document.querySelectorAll(".gallery img");
+const box = document.getElementById("lightbox");
+const big = document.getElementById("light-img");
+
+let i = 0;
+
+imgs.forEach((img,index)=>{
+    img.onclick = ()=>{
+        i=index;
+        show();
+        box.style.display="flex";
+    }
+});
+
+function show(){ big.src = imgs[i].src; }
+
+function next(){ i=(i+1)%imgs.length; show(); }
+function prev(){ i=(i-1+imgs.length)%imgs.length; show(); }
+
+function closeBox(){ box.style.display="none"; }
+
+</script>
+
+<script>
+document.querySelectorAll("img").forEach(img=>{
+    img.setAttribute("loading","lazy");
+});
+</script>
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+</body>
+</html>

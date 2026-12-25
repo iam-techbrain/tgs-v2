@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admissions - TGS</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="../css/index.css">
+
+<style>
+
+/* =========================
+RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, "Times New Roman", serif;
+    background:#f1f1f1;
+    overflow-x:hidden;
+    color:#222;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* =========================
+HERO SECTION
+========================= */
+
+.hero-banner{
+    position:relative;
+    height:320px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('/images/alumni/Almuni-2026.jpg')
+    center center/cover no-repeat;
+}
+
+.hero-banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    backdrop-filter:blur(4px);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    color:#fff;
+    text-align:center;
+    animation:fadeUp 1s ease;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    font-weight:500;
+    margin-bottom:12px;
+}
+
+.hero-content p{
+    font-size:15px;
+}
+
+.hero-content a{
+    color:#fff;
+}
+
+/* =========================
+BUTTON SECTION
+========================= */
+
+.class-section{
+    background:#8095a3;
+    padding:38px 20px;
+}
+
+/* EXACT CENTER SPACING */
+
+.class-buttons{
+    width:100%;
+    max-width:900px;
+
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+
+    gap:100px;
+}
+
+/* BUTTON */
+
+.class-btn{
+    min-width:170px;
+    height:42px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#b00020;
+    color:#fff;
+
+    border-radius:50px;
+    border:1.5px solid rgba(255,255,255,0.9);
+
+    font-size:17px;
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+.class-btn:hover{
+    background:#920019;
+
+    transform:
+    translateY(-3px)
+    scale(1.03);
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.18);
+}
+
+/* =========================
+ANIMATION
+========================= */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .hero-banner{
+        height:250px;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .class-buttons{
+        flex-direction:column;
+        gap:22px;
+    }
+
+    .class-btn{
+        width:220px;
+    }
+}
+
+@media(max-width:480px){
+
+    .hero-content h1{
+        font-size:2rem;
+    }
+
+    .hero-content p{
+        font-size:13px;
+    }
+
+    .class-section{
+        padding:30px 15px;
+    }
+
+    .class-btn{
+        width:100%;
+        max-width:230px;
+        font-size:15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<!-- =========================
+HERO SECTION
+========================= -->
+
+<section class="hero-banner">
+
+    <div class="hero-content">
+
+        <h1>Class-VI</h1>
+
+        <p>
+            <a href="#">Home</a>
+            /
+            Class-VI
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+BUTTON SECTION
+========================= -->
+
+<section class="class-section">
+
+    <div class="class-buttons">
+
+        <a href="/pages/class_6_a.html" class="class-btn">
+            Section VI-A
+        </a>
+
+        <a href="/pages/class_6_b.html" class="class-btn">
+            Section VI-B
+        </a>
+
+        <a href="/pages/class_6_c.html" class="class-btn">
+            Section VI-C
+        </a>
+
+        <a href="/pages/class_6_d.html" class="class-btn">
+            Section VI-D
+        </a>
+
+    </div>
+
+</section>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+
+</body>
+</html>

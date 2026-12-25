@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Gallery</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* BACKGROUND */
+body{
+    background:#cfcfcf;
+    font-family: Arial, sans-serif;
+}
+
+/* MAIN WRAPPER */
+.gallery-wrapper{
+    max-width:1100px;
+    margin:40px auto;
+    background:#ddd;
+    padding:20px;
+    border:1px solid #bbb;
+}
+
+/* TAB */
+.gallery-tab{
+    display:inline-block;
+    background:#eee;
+    padding:8px 20px;
+    border:1px solid #bbb;
+    border-bottom:none;
+    font-weight:600;
+    color:#2e7d32;
+}
+
+/* INNER BOX */
+.gallery-box{
+    border:1px solid #bbb;
+    padding:20px;
+    background:#eee;
+}
+
+/* IMAGE CARD */
+.gallery-img{
+    background:#fff;
+    padding:6px;
+    border:1px solid #ccc;
+    box-shadow:0 2px 6px rgba(0,0,0,0.2);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.gallery-img:hover{
+    transform:scale(1.03);
+}
+
+/* IMAGE */
+.gallery-img img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+/* POPUP */
+.image-popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.image-popup img{
+    max-width:90%;
+    max-height:90%;
+}
+
+.image-popup span{
+    position:absolute;
+    top:20px;
+    right:30px;
+    color:#fff;
+    font-size:35px;
+    cursor:pointer;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="gallery-wrapper">
+
+    <!-- TAB -->
+    <div class="gallery-tab">2025-2026</div>
+
+    <!-- BOX -->
+    <div class="gallery-box">
+
+        <div class="row g-3">
+
+            <!-- IMAGE LOOP -->
+            <!-- Just add class popup-img -->
+
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-1.jpg" class="popup-img">
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-2.jpg" class="popup-img">
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-3.jpg" class="popup-img">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-4.jpg" class="popup-img">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-5.jpg" class="popup-img">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-6.jpg" class="popup-img">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-7.jpg" class="popup-img">
+                </div>
+            </div>
+             <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-8.jpg" class="popup-img">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-9.jpg" class="popup-img">
+                </div>  
+            </div>  
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-10.jpg" class="popup-img">
+                </div>  
+            </div>  
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-11.jpeg" class="popup-img">
+                </div>  
+            </div>  
+            <div class="col-md-4">
+                <div class="gallery-img">
+                    <img src="/images/Alumni-Meet-2025-26/Alumni-Meet-2025-12.jpg" class="popup-img">
+                </div>  
+            </div>  
+            <!-- Copy same structure for all images -->
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- POPUP -->
+<div class="image-popup" id="popup">
+    <span onclick="closePopup()">&times;</span>
+    <img id="popup-img">
+</div>
+
+<script>
+
+// OPEN POPUP
+document.querySelectorAll('.popup-img').forEach(img => {
+    img.addEventListener('click', function(){
+        document.getElementById('popup').style.display = 'flex';
+        document.getElementById('popup-img').src = this.src;
+    });
+});
+
+// CLOSE POPUP
+function closePopup(){
+    document.getElementById('popup').style.display = 'none';
+}
+
+// CLOSE ON OUTSIDE CLICK
+document.getElementById('popup').addEventListener('click', function(e){
+    if(e.target.id === 'popup'){
+        closePopup();
+    }
+});
+
+</script>
+
+</body>
+</html>

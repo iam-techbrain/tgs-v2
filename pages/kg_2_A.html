@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admissions - TGS</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="../css/index.css">
+
+<style>
+
+/* =========================
+RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#e8e8e8;
+    font-family: "Poppins", Arial, sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+PAGE WRAPPER
+========================= */
+
+.page-container{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:140px 20px 80px;
+}
+
+/* =========================
+SYLLABUS CARD
+========================= */
+
+.syllabus-box{
+    width:100%;
+    max-width:480px;
+
+    background:#ffffff;
+
+    padding:38px 34px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.10);
+
+    border:1px solid #ececec;
+
+    text-align:center;
+
+    transition:0.35s ease;
+}
+
+.syllabus-box:hover{
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,0.15);
+}
+
+/* =========================
+ICON
+========================= */
+
+.syllabus-icon{
+    width:70px;
+    height:70px;
+
+    margin:0 auto 20px;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    box-shadow:
+    0 8px 20px rgba(0,198,251,0.25);
+}
+
+.syllabus-icon i{
+    color:#fff;
+    font-size:30px;
+}
+
+/* =========================
+TITLE
+========================= */
+
+.syllabus-box h3{
+    font-size:32px;
+    line-height:1.3;
+    color:#1f2d3d;
+    font-weight:700;
+    margin-bottom:14px;
+}
+
+/* =========================
+SUBTITLE
+========================= */
+
+.syllabus-text{
+    font-size:15px;
+    color:#666;
+    line-height:1.7;
+    margin-bottom:28px;
+}
+
+/* =========================
+DOWNLOAD BUTTON
+========================= */
+
+.download-btn{
+    width:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+
+    padding:18px 20px;
+
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    border-radius:14px;
+
+    font-size:18px;
+    font-weight:600;
+    line-height:1.5;
+
+    transition:0.35s ease;
+
+    box-shadow:
+    0 10px 25px rgba(0,198,251,0.25);
+}
+
+.download-btn:hover{
+    transform:translateY(-3px);
+
+    background:linear-gradient(135deg,#00c6fb,#4facfe);
+
+    box-shadow:
+    0 14px 30px rgba(0,198,251,0.35);
+}
+
+.download-btn i{
+    font-size:20px;
+}
+
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+    .page-container{
+        padding:120px 16px 60px;
+    }
+
+    .syllabus-box{
+        padding:30px 22px;
+        border-radius:18px;
+    }
+
+    .syllabus-box h3{
+        font-size:20px;
+    }
+
+    .syllabus-text{
+        font-size:14px;
+    }
+
+    .download-btn{
+        font-size:15px;
+        padding:16px;
+        line-height:1.6;
+    }
+
+    .syllabus-icon{
+        width:60px;
+        height:60px;
+    }
+
+    .syllabus-icon i{
+        font-size:25px;
+    }
+
+}
+
+/* // ===image========= */
+
+.page-container{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:24px;
+
+    padding:140px 20px 80px;
+}
+
+/* IMAGE */
+
+.syllabus-image{
+    width:100%;
+    max-width:980px;
+
+    display:block;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.10);
+
+    border:1px solid #ececec;
+}
+
+/* CARD */
+
+.syllabus-box{
+    width:100%;
+    max-width:580px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="page-container">
+    
+     <!-- <img src="/images/time-table2026.jpeg"
+        alt="Syllabus Icon"
+        class="syllabus-image"> -->
+
+    <div class="syllabus-box">
+        <a href="/class_update/Homework/KG-II_HOLIDAYHOMEWORK2026-27.pdf"
+        target="_blank"
+        class="download-btn">
+
+            <i class="fa-solid fa-download"></i>
+            KG-II-A Summer Holiday Homework 2026-27
+        </a>
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+
+</body>
+</html>

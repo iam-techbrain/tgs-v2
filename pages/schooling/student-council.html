@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Council</title>
+
+<link rel="stylesheet" href="../../css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+    margin:0;
+    background:#e6e6e6;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* TITLE */
+.section-title{
+    text-align:center;
+    font-size:28px;
+    margin:120px 0 40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.section-title:before,
+.section-title:after{
+    content:"";
+    width:120px;
+    height:4px;
+    background:#444;
+}
+
+/* SLIDER */
+.swiper{
+    width:100%;
+    padding:40px 0;
+}
+
+.swiper-slide{
+    text-align:center;
+}
+
+.swiper-slide img{
+    width:160px;
+    height:160px;
+    object-fit:cover;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* 🔥 LIGHTBOX */
+.lightbox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.85);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:6px;
+}
+
+.lightbox.active{
+    display:flex;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="section-title">Student Council Members 2026-27</div>
+
+<div class="swiper mySwiper">
+<div class="swiper-wrapper">
+
+<!-- ALL IMAGES (NO MISS) -->
+<div class="swiper-slide"><img src="/images/student_council/1_president.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/2_head.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/3_secretary.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/4_skylark_house_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/5_skylark_house_vice_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/6_heron_house_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/7_heron_house_vice_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/8_swallow_house_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/9_swallow_house_vice_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/10_puffin_house_captain.jpg" class="gallery-img"></div>
+<div class="swiper-slide"><img src="/images/student_council/11_puffin_house_vice_captain.jpg" class="gallery-img"></div>
+
+</div>
+
+<div class="swiper-pagination"></div>
+<div class="swiper-button-next"></div>
+<div class="swiper-button-prev"></div>
+
+</div>
+
+<!-- 🔥 LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <img id="lightbox-img">
+</div>
+
+<div id="footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+new Swiper(".mySwiper", {
+
+    slidesPerView: 5,
+    spaceBetween: 30,
+    centeredSlides: true,
+    loop: true,
+    initialSlide: 2,
+
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false
+    },
+
+    speed: 600,
+
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true
+    },
+
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+    },
+
+    breakpoints: {
+        1200: { slidesPerView: 5 },
+        992: { slidesPerView: 4 },
+        768: { slidesPerView: 3 },
+        576: { slidesPerView: 2 },
+        0: { slidesPerView: 1 }
+    }
+
+});
+
+/* 🔥 LIGHTBOX SCRIPT */
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+document.querySelectorAll(".gallery-img").forEach(img => {
+    img.addEventListener("click", () => {
+        lightbox.classList.add("active");
+        lightboxImg.src = img.src;
+    });
+});
+
+lightbox.addEventListener("click", () => {
+    lightbox.classList.remove("active");
+});
+</script>
+
+<script src="../../js/include.js"></script>
+
+</body>
+</html>

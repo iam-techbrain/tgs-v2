@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Director & Principal</title>
+
+<link rel="stylesheet" href="/css/index.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+
+body{
+    margin:0;
+    background:#e6e6e6;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* WRAPPER */
+.page-container{
+    padding:120px 20px 60px;
+}
+
+/* SECTION */
+.section{
+    max-width:1100px;
+    margin:0 auto 80px;
+}
+
+/* TITLE */
+.section-title{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.section-title:before,
+.section-title:after{
+    content:"";
+    width:120px;
+    height:4px;
+    background:#444;
+}
+
+/* FLEX ROW */
+.row{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+/* IMAGE */
+.profile-img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+}
+
+/* TEXT */
+.content{
+    flex:1;
+    font-size:16px;
+    line-height:1.9;
+    color:#333;
+}
+
+.content strong{
+    font-size:18px;
+}
+
+.quote{
+    font-style:italic;
+}
+
+/* 🔥 RESPONSIVE START */
+@media (max-width: 992px){
+
+    .row{
+        flex-direction:column;   /* stack */
+        align-items:center;
+        text-align:center;
+    }
+
+    .profile-img{
+        width:260px;
+        height:260px;
+    }
+
+    .content{
+        text-align:center;
+    }
+}
+
+@media (max-width: 600px){
+
+    .section-title{
+        font-size:22px;
+        gap:10px;
+    }
+
+    .section-title:before,
+    .section-title:after{
+        width:60px;   /* shorter lines */
+    }
+
+    .profile-img{
+        width:220px;
+        height:220px;
+    }
+
+    .content{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="page-container">
+
+<!-- 🔵 DIRECTOR -->
+<div class="section">
+
+    <div class="section-title">Director’s Sanctum</div>
+
+    <div class="row">
+
+        <img src="../images/Ms.-Babita-Prasad-Singh.jpg.webp" class="profile-img">
+
+        <div class="content">
+
+            <p><strong>Meet Ms. Babita Prasad Singh, Our Esteemed Director,</strong></p>
+
+            <p class="quote">
+            “I have been associated with Trinity Global School since its inception. I have had the pleasure to witness the school evolve to become one of the best schools in Patna churning out not only confident students but responsible citizens as well.
+            </p>
+
+            <p class="quote">
+            At TGS we ensure holistic development of our children- a mission clearly reflected in our comprehensive educational program starting from Kindergarten I to Grade XII. We share the belief that learning should be exciting, joyful, and memorable.
+            </p>
+
+            <p class="quote">
+            Our highly motivated and passionate team of mentors, teachers, and support personnel ensure the well-being of both the institution and the children. Each individual works towards bringing out the best in your child by realizing and acknowledging the fact that each child is unique with tremendous potential to grow and learn.
+            </p>
+
+            <p class="quote">
+            As we continue our sincere pursuit of creating the best life pathways for our children, our entire team at TGS would like to thank you for entrusting us with your child’s education.”
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- 🔵 PRINCIPAL -->
+<div class="section">
+
+    <div class="section-title">Principal’s Desk</div>
+
+    <div class="row">
+
+        <img src="../images/santosh-sir-principal-2.jpg-300x284.webp" class="profile-img">
+
+        <div class="content">
+
+            <p><strong>Meet Mr. Santosh Kumar, Our Respected Principal.</strong></p>
+
+            <p>
+            An Alumni of IIT Kharagpur, he has specialized in Chemical Science in the branch of Industrial Chemistry. He went on to do his MS from Ghent University, Belgium with the thesis "Quantum Mechanical Calculation" under the guidance of Prof (Dr) Patrick Bulltinck. Mr. Santosh personifies passion with perseverance and makes learning easy for students.
+            </p>
+
+            <p class="quote">
+            “Thank you for choosing TGS for your child. I have been privileged to be a part of the school’s wonderful journey and strong pedagogical fundamentals.
+            </p>
+
+            <p class="quote">
+            We as educators, seek to provide an environment that enriches children with knowledge through academics and co-curricular activities. We sincerely aim at inculcating in them discipline, respect, values, and compassion. We want our children to be happy and enjoy their schooling journey, hence we have several sporting activities, designed to bring out every child’s potential and help them realize it to the fullest. Improving ourselves and adapting to the ever evolving and innovative education system is what we constantly strive to achieve. This helps us in creating an enabling and engaging environment for our students. We are sure that at TGS, your child will have a fulfilling schooling life giving them a strong and secure foundation to overcome challenges as well as take pride in the achievements.”
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+
+</body>
+</html>

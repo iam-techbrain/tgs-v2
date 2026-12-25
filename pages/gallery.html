@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TGS Gallery 2025-2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Poppins, sans-serif;
+    color:#fff;
+    background:url("/images/ethos1-scaled.jpg") center/cover fixed no-repeat;
+    overflow-x:hidden;
+}
+
+/* BLUR OVERLAY */
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    backdrop-filter: blur(20px);
+    background:rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+/* ===== HEADER ===== */
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100px;              /* ðŸ”¥ balanced height */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+    background:rgba(0,0,0,0.35);
+    z-index:999;
+}
+
+/* LOGO FIX */
+.header img{
+    height:80px;               /* ðŸ”¥ FIXED (131 à¤¨à¤¹à¥€à¤‚) */
+    width:auto;
+    object-fit:contain;
+}
+
+/* NAV */
+.nav{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav a{
+    color:#fff;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:500;
+    white-space:nowrap;
+}
+
+/* ===== HERO ===== */
+.hero{
+    height:500px;
+    background:url("/images/ethos1-scaled.jpg") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:100px;   /* ðŸ”¥ match header */
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:300;
+    letter-spacing:5px;
+    margin:0;
+}
+
+/* ===== SECTION ===== */
+.section{
+    padding:60px 50px;
+}
+
+.section-title{
+    display:inline-block;
+    background:#000;
+    padding:8px 14px;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+/* ===== GALLERY ===== */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(110px, 1fr));
+    gap:10px;
+}
+
+.gallery img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+    border-radius:4px;
+    display:block;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.95);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:80%;
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    font-size:40px;
+    cursor:pointer;
+}
+
+.navbtn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:50px;
+    cursor:pointer;
+    padding:20px;
+}
+
+.prev{left:0;}
+.next{right:0;}
+
+/* ===== TABLET ===== */
+@media (max-width:991px){
+
+.header{
+    height:80px;
+    padding:0 15px;
+}
+
+.header img{
+    height:55px;
+}
+
+.nav{
+    gap:12px;
+}
+
+.nav a{
+    font-size:13px;
+}
+
+.hero{
+    height:360px;
+    margin-top:80px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+}
+
+/* ===== MOBILE ===== */
+@media (max-width:640px){
+
+.header{
+    height:70px;
+}
+
+.header img{
+    height:45px;
+}
+
+.nav{
+    gap:8px;
+}
+
+.nav a{
+    font-size:11px;
+}
+
+.hero{
+    height:260px;
+    margin-top:70px;
+}
+
+.hero h1{
+    font-size:26px;
+}
+
+.section{
+    padding:30px 15px;
+}
+
+.section-title{
+    font-size:18px;
+}
+
+.gallery{
+    grid-template-columns:repeat(auto-fit, minmax(90px, 1fr));
+}
+
+.gallery img{
+    height:75px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <img src="/images/tgs-logo-260x260px-1-1.png">
+    <div class="nav">
+        <a href="/pages/gallery2026-27.html">2026-2027</a>
+        <a href="#">2025-2026</a>
+        <a href="/pages/gallery24-25.html">2024-2025</a>
+        <a href="">─</a>
+        <a href="/index.html">HOME</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>2025-2026</h1>
+</div>
+
+<!-- ===== SECTION TEMPLATE ===== -->
+
+<div class="section">
+    <div class="section-title">MONT CONVOCATION</div>
+    <div class="gallery">
+        <img src="/images/Mont-convocation-1.png">
+        <img src="/images/Mont-convocation-2.png">
+        <img src="/images/Mont-convocation-3.png">
+        <img src="/images/Mont-convocation-4.png">
+        <img src="/images/Mont-convocation-5.png">
+        <img src="/images/Mont-convocation-6.png">
+        <img src="/images/Mont-convocation-7.png">
+        <img src="/images/Mont-convocation-8.png">
+        <img src="/images/Mont-convocation-9.png">
+        <img src="/images/Mont-convocation-10.png">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">SENIOR URJA</div>
+    <div class="gallery">
+        <img src="/images/Senior-Urja-2025.jpg">
+        <img src="/images/Senior-Urja-2025-2.jpg">
+        <img src="/images/Senior-Urja-2025-3.jpg">
+        <img src="/images/Senior-Urja-2025-4.jpg">
+        <img src="/images/Senior-Urja-2025-5.jpg">
+        <img src="/images/Senior-Urja-2025-6.jpg">
+        <img src="/images/Senior-Urja-2025-7.jpg">
+        <img src="/images/Senior-Urja-2025-8.jpg">
+        <img src="/images/Senior-Urja-2025-9.jpg">
+        <img src="/images/Senior-Urja-2025-10.jpg">
+        
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">JUNIOR URJA</div>
+    <div class="gallery">
+        <img src="/images/Junior-Urja-2025.jpg">
+        <img src="/images/Junior-Urja-2025-2.jpg">
+        <img src="/images/Junior-Urja-2025-3.jpg">
+        <img src="/images/Junior-Urja-2025-4.jpg">
+        <img src="/images/Junior-Urja-2025-5.jpg">
+        <img src="/images/Junior-Urja-2025-6.jpg">
+        <img src="/images/Junior-Urja-2025-7.jpg">
+        <img src="/images/Junior-Urja-2025-8.jpg">
+        <img src="/images/Junior-Urja-2025-9.jpg">
+        <img src="/images/Junior-Urja-2025-10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">ALUMNI MEET</div>
+    <div class="gallery">
+        <img src="/images/Alumni-Meet-2025.jpg">
+        <img src="/images/Alumni-Meet-2025-2.jpg">
+        <img src="/images/Alumni-Meet-2025-3.jpg">
+        <img src="/images/Alumni-Meet-2025-4.jpg">
+        <img src="/images/Alumni-Meet-2025-5.jpg">
+        <img src="/images/Alumni-Meet-2025-6.jpg">
+        <img src="/images/Alumni-Meet-2025-7.jpg">
+        <img src="/images/Alumni-Meet-2025-8.jpg">
+        <img src="/images/Alumni-Meet-2025-9.jpg">
+        <img src="/images/Alumni-Meet-2025-10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">MUSICAL NIGHT</div>
+    <div class="gallery">
+        <img src="/images/Musical-Night-2025-1.jpg">
+        <img src="/images/Musical-Night-2025-2.jpg">
+        <img src="/images/Musical-Night-2025-3.jpg">
+        <img src="/images/Musical-Night-2025-4.jpg">
+        <img src="/images/Musical-Night-2025-5.jpg">
+        <img src="/images/Musical-Night-2025-6.jpg">
+        <img src="/images/Musical-Night-2025-7.jpg">
+        <img src="/images/Musical-Night-2025-8.jpg">
+        <img src="/images/Musical-Night-2025-9.jpg">
+        <img src="/images/Musical-Night-2025-10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">CHRISTMAS DAY</div>
+    <div class="gallery">
+        <img src="/images/Christmas1.jpg">
+        <img src="/images/Christmas2.jpg">
+        <img src="/images/Christmas3.jpg">
+        <img src="/images/Christmas4.jpg">
+        <img src="/images/Christmas5.jpg">
+        <img src="/images/Christmas6.jpg">
+        <img src="/images/Christmas7.jpg">
+        <img src="/images/Christmas8.jpg">
+        <img src="/images/Christmas9.jpg">
+        <img src="/images/Christmas10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">EXCURSION</div>
+    <div class="gallery">
+        <img src="/images/Excursion1.jpg">
+        <img src="/images/Excursion2.jpg">
+        <img src="/images/Excursion3.jpg">
+        <img src="/images/Excursion4.jpg">
+        <img src="/images/Excursion5.jpg">
+        <img src="/images/Excursion6.jpg">
+        <img src="/images/Excursion7.jpg">
+        <img src="/images/Excursion8.jpg">
+        <img src="/images/Excursion9.jpg">
+        <img src="/images/Excursion10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">MATH MANIA</div>
+    <div class="gallery">
+        <img src="/images/Maths-Mania-1-1-1.jpg">
+        <img src="/images/Maths-Mania-2-1-1.jpg">
+        <img src="/images/Maths-Mania-3-1-1.jpg">
+        <img src="/images/Maths-Mania-4-1-1.jpg">
+        <img src="/images/Maths-Mania-5-1-1.jpg">
+        <img src="/images/Maths-Mania-6-1-1.jpg">
+        <img src="/images/Maths-Mania-7-1.jpg">
+        <img src="/images/Maths-Mania-8-1-1.jpg">
+        <img src="/images/Maths-Mania-9-1-1.jpg">
+        <img src="/images/Maths-Mania-10.jpg">
+    </div>
+</div>
+<div class="section">
+    <div class="section-title">MONT INQUISITIVE</div>
+    <div class="gallery">
+        <img src="/images/Mont-Inquisitive-1.jpg">
+        <img src="/images/Mont-Inquisitive-2.jpg">
+        <img src="/images/Mont-Inquisitive-3.jpg">
+        <img src="/images/Mont-Inquisitive-4.jpg">
+        <img src="/images/Mont-Inquisitive-5.jpg">
+        <img src="/images/Mont-Inquisitive-6.jpg">
+        <img src="/images/Mont-Inquisitive-7.jpg">
+        <img src="/images/Mont-Inquisitive-8.jpg">
+        <img src="/images/Mont-Inquisitive-9.jpg">
+        <img src="/images/Mont-Inquisitive-10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">PRAYAAS</div>
+    <div class="gallery">
+        <img src="/images/PRAYAAS-G-IV-V-1.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-2.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-3.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-4.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-5.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-6.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-7.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-8.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-9.jpg">
+        <img src="/images/PRAYAAS-G-IV-V-10.jpg">
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">INQUISITIVE GRADE â€“ I to XII</div>
+    <div class="gallery">
+        <img src="/images/Inquisitive-Grade-1-to-12-1.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-2.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-3.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-4.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-5.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-6.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-7.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-8.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-9.jpg">
+        <img src="/images/Inquisitive-Grade-1-to-12-10.jpg">
+    </div>
+</div>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeBox()">&times;</span>
+    <span class="navbtn prev" onclick="prev()">&#10094;</span>
+    <img id="light-img">
+    <span class="navbtn next" onclick="next()">&#10095;</span>
+</div>
+
+<script>
+
+const imgs = document.querySelectorAll(".gallery img");
+const box = document.getElementById("lightbox");
+const big = document.getElementById("light-img");
+
+let i = 0;
+
+imgs.forEach((img,index)=>{
+    img.onclick = ()=>{
+        i=index;
+        show();
+        box.style.display="flex";
+    }
+});
+
+function show(){ big.src = imgs[i].src; }
+
+function next(){ i=(i+1)%imgs.length; show(); }
+function prev(){ i=(i-1+imgs.length)%imgs.length; show(); }
+
+function closeBox(){ box.style.display="none"; }
+
+</script>
+
+<script>
+document.querySelectorAll("img").forEach(img=>{
+    img.setAttribute("loading","lazy");
+});
+</script>
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+</body>
+</html>

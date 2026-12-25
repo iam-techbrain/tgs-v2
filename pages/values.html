@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vision, Mission & Philosophy | Trinity Global School</title>
+
+    <link rel="stylesheet" href="/css/index.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        /* BODY */
+
+        body {
+            margin: 0;
+            font-family: "Poppins", Arial, sans-serif;
+            background: #f4f7fb;
+        }
+
+        /* SECTION BACKGROUND */
+
+        .values-section {
+            width: 100%;
+            background: radial-gradient(
+                ellipse at top left,
+                #dce9f8 0%,
+                #f4f7fb 45%,
+                #eaf1f9 100%
+            );
+        }
+
+        /* MAIN CONTAINER */
+
+        .values-container {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            align-items: stretch;
+            gap: 30px;
+
+            max-width: 1400px;
+            margin: 0 auto;
+
+            /* HEADER SPACING FIX */
+
+            padding: 145px 50px 40px;
+
+            box-sizing: border-box;
+        }
+
+        /* CARD DESIGN */
+
+        .values-card {
+            position: relative;
+            width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            padding: 15px 25px 25px;
+
+            background: linear-gradient(
+                160deg,
+                #dce7f5 0%,
+                #f0f5fb 35%,
+                #ffffff 100%
+            );
+
+            border: 1px solid #d5e2f0;
+            border-top: 4px solid #2f6fb6;
+            border-radius: 18px;
+
+            box-shadow: 0 8px 30px rgba(32, 75, 125, 0.10);
+
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+
+            overflow: hidden;
+        }
+
+        /* CARD HOVER EFFECT */
+
+        .values-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(32, 75, 125, 0.18);
+        }
+
+        /* TITLE IMAGE CONTAINER */
+
+        .values-card-header {
+            width: 100%;
+            height: 85px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            margin-bottom: 10px;
+            flex-shrink: 0;
+        }
+
+        /* SAME TITLE IMAGE DIMENSIONS */
+
+        .values-card-header img {
+            display: block;
+            width: 220px;
+            height: 85px;
+            max-width: 100%;
+
+            object-fit: contain;
+            object-position: center;
+
+            margin: 0;
+            padding: 0;
+        }
+
+        /* CARD CONTENT */
+
+        .values-card-content {
+            width: 100%;
+            flex: 1;
+        }
+
+        /* PARAGRAPH */
+
+        .values-card p {
+            width: 100%;
+            font-size: 14px;
+            font-weight: 400;
+            color: #374151;
+
+            line-height: 1.8;
+            text-align: justify;
+
+            margin: 0 0 12px;
+            padding: 0;
+
+            letter-spacing: 0;
+        }
+
+        /* SUBTITLE */
+
+        .values-card h5 {
+            width: 100%;
+            color: #2f6fb6;
+            font-size: 16px;
+            font-weight: 600;
+
+            line-height: 1.5;
+            letter-spacing: 0.3px;
+
+            text-align: left;
+
+            margin: 8px 0 12px;
+        }
+
+        /* LIST */
+
+        .values-card ul {
+            width: 100%;
+            box-sizing: border-box;
+
+            text-align: justify;
+
+            margin: 0 0 15px;
+            padding-left: 20px;
+        }
+
+        .values-card ul li {
+            font-size: 14px;
+            font-weight: 400;
+            color: #374151;
+
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .values-card ul li::marker {
+            color: #2f6fb6;
+        }
+
+        /* BOLD TEXT */
+
+        .values-card strong {
+            color: #243b53;
+            font-weight: 600;
+        }
+
+        /* LAST PARAGRAPH */
+
+        .values-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* TABLET RESPONSIVE */
+
+        @media (max-width: 1100px) {
+
+            .values-container {
+                padding: 145px 30px 40px;
+                gap: 20px;
+            }
+
+            .values-card {
+                padding: 15px 20px 25px;
+            }
+
+            .values-card-header {
+                height: 85px;
+                margin-bottom: 10px;
+            }
+
+            .values-card-header img {
+                width: 200px;
+                height: 80px;
+            }
+
+        }
+
+        /* MOBILE AND SMALL TABLET */
+
+        @media (max-width: 900px) {
+
+            .values-container {
+                grid-template-columns: 1fr;
+                max-width: 650px;
+
+                padding: 145px 25px 40px;
+
+                gap: 25px;
+            }
+
+            .values-card {
+                padding: 15px 25px 25px;
+            }
+
+            .values-card-header {
+                height: 85px;
+                margin-bottom: 10px;
+            }
+
+            .values-card-header img {
+                width: 220px;
+                height: 85px;
+            }
+
+        }
+
+        /* SMALL MOBILE */
+
+        @media (max-width: 480px) {
+
+            .values-container {
+                padding: 130px 15px 30px;
+                gap: 20px;
+            }
+
+            .values-card {
+                padding: 15px 20px 20px;
+                border-radius: 15px;
+            }
+
+            .values-card-header {
+                height: 80px;
+                margin-bottom: 10px;
+            }
+
+            .values-card-header img {
+                width: 200px;
+                height: 80px;
+            }
+
+            .values-card p,
+            .values-card ul li {
+                font-size: 14px;
+                line-height: 1.7;
+            }
+
+            .values-card h5 {
+                font-size: 15px;
+            }
+
+        }
+
+        /* REDUCED MOTION */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .values-card {
+                transition: none;
+            }
+
+            .values-card:hover {
+                transform: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+
+    <div id="header"></div>
+
+
+    <!-- VISION, MISSION AND PHILOSOPHY SECTION -->
+
+    <section class="values-section">
+
+        <div class="values-container">
+
+
+            <!-- VISION CARD -->
+
+            <div class="values-card">
+
+                <div class="values-card-header">
+
+                    <img
+                        src="../images/Vision-300x120.png.webp"
+                        alt="Vision"
+                    >
+
+                </div>
+
+                <div class="values-card-content">
+
+                    <p>
+                        To nurture and empower every child in a caring and
+                        inclusive learning environment where curiosity is
+                        encouraged, individuality is respected, and potential
+                        is fully realized.
+
+                        <strong>Trinity Global School</strong> envisions shaping
+                        happy and confident learners who are grounded in strong
+                        values, equipped with sound knowledge, and enriched
+                        with essential life skills.
+                    </p>
+
+                    <p>
+                        Our vision is to develop responsible global citizens
+                        who think critically, communicate effectively, act
+                        ethically, and adapt confidently to an ever-changing
+                        world.
+
+                        By fostering academic excellence, emotional well-being,
+                        creativity, and social responsibility, we aim to prepare
+                        our students not only for success in their chosen paths
+                        but also to make meaningful and positive contributions
+                        to society and the world at large.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MISSION CARD -->
+
+            <div class="values-card">
+
+                <div class="values-card-header">
+
+                    <img
+                        src="../images/Mission-300x113.png.webp"
+                        alt="Mission"
+                    >
+
+                </div>
+
+                <div class="values-card-content">
+
+                    <p>
+                        At <strong>Trinity Global School,</strong> our mission
+                        is to nurture the holistic development of every child
+                        by imparting quality education, fostering strong values,
+                        and promoting physical well-being within a safe,
+                        secure, and healthy environment.
+
+                        We are committed to shaping confident learners into
+                        responsible, compassionate, and socially aware citizens
+                        of tomorrow.
+                    </p>
+
+                    <h5>We achieve this mission through:</h5>
+
+                    <ul>
+
+                        <li>
+                            High-quality education delivered by qualified,
+                            dedicated, and passionate educators who inspire
+                            curiosity, discipline, and excellence
+                        </li>
+
+                        <li>
+                            Comprehensive sports and fine arts programs,
+                            supported by professional coaches and modern
+                            facilities, to encourage physical fitness,
+                            creativity, and teamwork
+                        </li>
+
+                        <li>
+                            Robust infrastructure, including well-designed
+                            academic spaces and expansive playgrounds,
+                            that support effective learning and all-round
+                            development
+                        </li>
+
+                    </ul>
+
+                    <p>
+                        Through this integrated approach,
+                        <strong>Trinity Global School</strong> strives to
+                        empower students with knowledge, values, resilience,
+                        and skills essential for success in life and society.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PHILOSOPHY CARD -->
+
+            <div class="values-card">
+
+                <div class="values-card-header">
+
+                    <img
+                        src="../images/Philosophy-300x117.png.webp"
+                        alt="Philosophy"
+                    >
+
+                </div>
+
+                <div class="values-card-content">
+
+                    <p>
+                        At <strong>Trinity Global School,</strong> we believe
+                        that strong reasoning and clear communication are
+                        the cornerstones of lifelong success.
+
+                        Mathematics is more than numbers, it is the art of
+                        logical thinking, problem-solving, and analytical
+                        reasoning.
+
+                        A sound mathematical foundation sharpens the intellect
+                        and prepares students to excel in competitive and
+                        professional environments.
+                    </p>
+
+                    <p>
+                        Equally vital is the power of effective communication.
+                        Ideas gain meaning only when they are clearly expressed.
+
+                        From academics to relationships, leadership to
+                        collaboration, communication shapes every aspect
+                        of life.
+
+                        Without it, even the strongest efforts remain
+                        incomplete.
+                    </p>
+
+                    <p>
+                        With this belief at our core,
+                        <strong>Trinity Global School</strong> places a
+                        focused emphasis on Mathematics and English
+                        communication skills, ensuring our students develop
+                        clarity of thought, confidence of expression, and a
+                        robust academic foundation.
+                    </p>
+
+                    <p>
+                        Through this balanced approach, we nurture thinkers
+                        who can reason logically, communicate effectively,
+                        and lead responsibly in a dynamic global world.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- WEBSITE FOOTER -->
+
+    <div id="footer"></div>
+
+
+    <!-- HEADER AND FOOTER SCRIPT -->
+
+    <script src="../js/include.js"></script>
+
+</body>
+
+</html>

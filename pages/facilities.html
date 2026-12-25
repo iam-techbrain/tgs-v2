@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilities - TGS</title>
+
+<link rel="stylesheet" href="../css/index.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+    margin:0;
+    background:#e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+/* SECTION */
+.facilities{
+    max-width:1100px;
+    margin:130px auto 60px;
+    padding:0 20px;
+}
+
+/* GRID */
+.facility-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+/* CARD */
+.facility-card{
+    position:relative;
+    overflow:hidden;
+}
+
+/* IMAGE */
+.facility-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    display:block;
+    transition:0.4s;
+}
+
+/* DARK OVERLAY */
+.facility-card::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.35);
+}
+
+/* TEXT */
+.facility-title{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+    font-size:20px;
+    font-weight:600;
+    z-index:2;
+    text-align:center;
+}
+
+/* HOVER EFFECT */
+.facility-card:hover img{
+    transform:scale(1.1);
+}
+
+/* MOBILE */
+@media (max-width:768px){
+    .facility-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .facility-card img{
+        height:auto;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="facilities">
+
+    <div class="facility-grid">
+
+        <!-- 1 -->
+        <div class="facility-card">
+            <img src="/images/Facilities-Category-01-1-300x180.jpg.webp"">
+          
+        </div>
+
+        <!-- 2 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-07-1-300x180.jpg.webp">
+           
+        </div>
+
+        <!-- 3 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-10-1-300x180.jpg.webp">
+            
+        </div>
+
+        <!-- 4 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-06-1-300x180.jpg.webp">
+            
+        </div>
+
+        <!-- 5 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-05-1-300x180.jpg.webp">
+            
+        </div>
+
+        <!-- 6 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-03-300x180.jpg.webp">
+        
+        </div>
+
+        <!-- 7 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-12-300x180.jpg.webp">
+            
+        </div>
+
+        <!-- 8 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-08-1-300x180.jpg.webp">
+          
+        </div>
+
+        <!-- 9 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-02-1-300x180.jpg.webp">
+           
+        </div>
+
+        <!-- 10 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-04-1-300x180.jpg.webp">
+           
+        </div>
+
+        <!-- 11 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-09-1-1-300x180.png.webp">
+          
+        </div>
+
+        <!-- 12 -->
+        <div class="facility-card">
+            <img src="/images\Facilities-Category-11-1-300x180.png.webp">
+           
+        </div>
+
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+
+</body>
+</html>

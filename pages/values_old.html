@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Values</title>
+
+<link rel="stylesheet" href="/css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f4f7fb;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    padding: 130px 60px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 380px;
+    background: linear-gradient(180deg, #d1d5db, #ffffff);
+    border-radius: 12px;
+    padding: 50px 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* ICON */
+.card img {
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+/* TITLE */
+.card h5 {
+    color: #2f6fb6;
+    font-size: 16px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-align: justify;
+}
+
+/* TEXT */
+.card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    text-align: justify;   /* ðŸ‘ˆ main change */
+}
+
+.card ul {
+    text-align: justify;
+    margin-top: 15px;
+    padding-left: 18px;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .card p,
+    .card ul li,
+    .card h5 {
+        text-align: justify;   /* 👈 justify remove */
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;   /* 👈 center fix */
+    }
+}
+
+/*mobile view */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 80px 20px;   /* reduce side spacing */
+        gap: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 95%;   /* keeps nice margin on sides */
+        margin: 0 auto;
+        padding: 30px 20px;
+    }
+
+    .card p,
+    .card ul li,
+    .card h5 {
+        text-align: justify;   /* better readability on mobile */
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="container">
+
+    <!-- ðŸ”µ VISION -->
+    <div class="card">
+        <img src="../images/Vision-300x120.png.webp">
+        <!-- <h2>VISION</h2> -->
+        <p>
+        To nurture and empower every child in a caring and inclusive learning environment where curiosity is encouraged, individuality is respected, and potential is fully realized.
+        <strong>Trinity Global School</strong> envisions shaping happy and confident learners who are grounded in strong values, equipped with sound knowledge, and enriched with essential life skills.
+        </p>
+        <p>Our vision is to develop responsible global citizens who think critically, communicate effectively, act ethically, and adapt confidently to an ever-changing world.
+             By fostering academic excellence, emotional well-being, creativity, and social responsibility, we aim to prepare our students not only for success in their chosen paths but also to make meaningful and positive contributions to society and the world at large.
+        
+        </p>
+    </div>
+
+    <!-- ðŸ”µ MISSION -->
+    <div class="card">
+        <img src="../images/Mission-300x113.png.webp">
+        <!-- <h2>MISSION</h2> -->
+
+        <p>
+        At <strong>Trinity Global School,</strong> our mission is to nurture the holistic development of every child by imparting quality education, fostering strong values, and promoting physical well-being within a safe, secure, and healthy environment.
+        We are committed to shaping confident learners into responsible, compassionate, and socially aware citizens of tomorrow.
+        </p>
+        <h5>We achieve this mission through:</h5>
+        <ul>
+            <li>High-quality education delivered by qualified, dedicated, and passionate educators who inspire curiosity, discipline, and excellence</li>
+            <li>Comprehensive sports and fine arts programs, supported by professional coaches and modern facilities, to encourage physical fitness, creativity, and teamwork</li>
+            <li>Robust infrastructure, including well-designed academic spaces and expansive playgrounds, that support effective learning and all-round development</li>
+        </ul>
+
+        <p>
+        Through this integrated approach, <strong>Trinity Global School</strong> strives to empower students with knowledge, values, resilience, and skills essential for success in life and society.
+        </p>
+    </div>
+
+    <!-- ðŸ”µ VALUES / PHILOSOPHY -->
+    <div class="card">
+        <img src="../images/Philosophy-300x117.png.webp">
+        <!-- <h2>VALUES</h2> -->
+
+        <p>
+        At <strong>Trinity Global School,</strong> we believe that strong reasoning and clear communication are the cornerstones of lifelong success. Mathematics is more than numbers, it is the art of logical thinking, problem-solving, and analytical reasoning.
+        A sound mathematical foundation sharpens the intellect and prepares students to excel in competitive and professional environments.
+        </p>
+
+        <p>
+        Equally vital is the power of effective communication. Ideas gain meaning only when they are clearly expressed.
+        From academics to relationships, leadership to collaboration, communication shapes every aspect of life.
+        Without it, even the strongest efforts remain incomplete.
+        </p>
+
+        <p>
+        With this belief at our core, <strong>Trinity Global School</strong> places a focused emphasis on Mathematics and English communication skills,
+        ensuring our students develop clarity of thought, confidence of expression, and a robust academic foundation.
+        </p>
+
+        <p>
+        Through this balanced approach,
+        we nurture thinkers who can reason logically, communicate effectively, and lead responsibly in a dynamic global world.
+        </p>
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+
+</body>
+</html>

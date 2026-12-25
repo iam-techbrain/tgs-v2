@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TGS FAQ - Plus Size</title>
+
+<link rel="stylesheet" href="../../css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+    margin:0;
+    background:#e6e6e6;
+    font-family:Poppins, sans-serif;
+}
+
+/* 🔥 HEADER GAP FIX */
+.faq-container{
+    padding-top:160px;
+    padding-bottom:80px;
+}
+
+/* 🔥 TITLE (same as screenshot) */
+.faq-title{
+    text-align:center;
+    font-size:26px;
+    margin-bottom:50px;
+    position:relative;
+}
+
+.faq-title:before,
+.faq-title:after{
+    content:"";
+    display:inline-block;
+    width:120px;
+    height:4px;
+    background:#444;
+    margin:0 20px;
+    vertical-align:middle;
+}
+
+/* ORIGINAL CSS (UNCHANGED — only spacing tuned) */
+
+.accordion-category {
+    background-color: #2e3445;
+    border-radius: 25px;
+    margin: 20px auto;
+    max-width: 1100px;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.accordion-category summary {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 18px 25px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    position: relative;
+}
+
+.accordion-category[open] summary::after {
+    content: "-";
+    position: absolute;
+    right: 25px;
+    font-size: 22px;
+}
+
+.accordion-category summary::after {
+    content: "+";
+    position: absolute;
+    right: 25px;
+    font-size: 22px;
+}
+
+.faq-item {
+    border-top: 1px solid #ddd;
+    background:#fff;
+}
+
+.faq-item summary {
+    padding: 18px 25px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #f5f7ff;
+}
+
+.faq-item p {
+    padding: 0 25px 20px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary{
+    list-style:none;
+}
+
+summary::marker{
+    display:none;
+}
+.faq-item summary,
+.faq-item p {
+    color: #000 !important;
+    opacity: 1 !important;
+}
+
+/* ===== MOBILE FIX ===== */
+@media (max-width: 768px){
+
+    .faq-title{
+        font-size: 22px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+        display: inline-block;
+        border-bottom: 2px solid #000;
+        padding-bottom: 6px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .faq-title:before,
+    .faq-title:after{
+        display: none;
+    }
+
+    .faq-container{
+        text-align: center;
+    }
+}
+
+
+/* AUTO NUMBERING */
+.accordion-category {
+    counter-reset: faq-counter;
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+/* number */
+.faq-item summary::before {
+    counter-increment: faq-counter;
+    content: counter(faq-counter) ".";
+    font-weight: bold;
+    min-width: 22px;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px){
+
+    .faq-item summary {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .faq-item summary::before {
+        min-width: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="faq-container">
+
+<h4 class="faq-title">FREQUENTLY ASKED QUESTIONS (FAQs)</h4>
+
+<!-- ORIGINAL CONTENT START (UNCHANGED) -->
+
+<details class="accordion-category">
+<summary>GENERAL INFORMATION</summary>
+
+<details class="faq-item">
+<summary>Is the school affiliated to CBSE?</summary>
+<p>Yes, TGS is affiliated to CBSE. Our CBSE Affiliation Number is 330713 and we follow the NCERT/CBSE curriculum.</p>
+</details>
+
+<details class="faq-item">
+<summary>How old are your school?</summary>
+<p>TGS began its journey in 2015 and is now among the best schools in Patna providing quality education.</p>
+</details>
+
+<details class="faq-item">
+<summary>Why should I choose your school for my child?</summary>
+<p>Our school stands out for several key reasons:<br> • Passionate and Dedicated teachers<br> • Thoughtfully curated timetable blending academics, sports, and co-curricular activities<br> • A safe, healthy, and nurturing environment<br> • Strong bond between teachers, students, and parents</p>
+</details>
+
+</details>
+
+<details class="accordion-category">
+<summary>ACADEMICS</summary>
+
+<details class="faq-item">
+<summary>Does the school offer Boarding or Hostel facilities?</summary>
+<p>Yes, for boys (Grades III–XII) and girls (Grades VII–XII), within the campus.</p>
+</details>
+
+<details class="faq-item">
+<summary>What is your teaching methodology and pedagogy?</summary>
+<p>We follow a holistic and experiential approach to teaching:<br> • Foundational learning of numeracy and literacy<br> • English writing, book reading sessions, and personality development classes<br> • Hands-on practice in mathematics, including quizzes and board work</p>
+</details>
+
+<details class="faq-item">
+<summary>How is student progress assessed?</summary>
+<p>Our assessment system ensures consistent and comprehensive evaluation:<br> • Weekly tests, unit tests, half-yearly, and final examinations<br> • Regular notebook checks to ensure classroom engagement<br> • Homework tracking system for both Day Boarding and After Boarding students<br> • Anecdotal records to monitor behavioural and academic development</p>
+</details>
+
+<details class="faq-item">
+<summary>How do you address the personalized learning needs of students?</summary>
+<p>We support personalized and individual learning through:<br> • Revision worksheets, homework tracking, and regular weekly & online tests<br> • Open-door policy for students to approach teachers for doubt clarification<br> • Dedicated remedial classes to provide additional academic support</p>
+</details>
+
+<details class="faq-item">
+<summary>How many languages are taught in your school?</summary>
+<p>English, Hindi, Sanskrit, and German.</p>
+</details>
+
+</details>
+
+<details class="accordion-category">
+<summary>EXTRA-CURRICULUM</summary>
+
+<details class="faq-item">
+<summary>What indoor and outdoor sports facilities do you offer?</summary>
+<p>Table Tennis, Badminton, Chess, Cricket, Tennis, Basketball, Football, Volleyball, Archery, Skating.</p>
+</details>
+
+<details class="faq-item">
+<summary>Is there a focus on English Speaking and communication skills?</summary>
+<p>Absolutely. We emphasize on English across all classes.<br> • A dedicated Personality Development team trains students in effective communication<br> • English is the primary medium of interaction between teachers and students</p>
+</details>
+
+</details>
+
+<details class="accordion-category">
+<summary>FACILITIES</summary>
+
+<details class="faq-item">
+<summary>Are there medical facilities on campus?</summary>
+<p>There is an on-site infirmary with a trained nurse, along with tie-ups with nearby hospitals for emergencies.</p>
+</details>
+
+<details class="faq-item">
+<summary>What safety measures are in place for students?</summary>
+<p>The school has 24x7 CCTV surveillance, trained security staff, GPS-tracked transport, and a strict visitor management system.</p>
+</details>
+
+<details class="faq-item">
+<summary>Does the school provide transportation?</summary>
+<p>Yes, TGS has its own Transport facility. We have complete supervision and tracking in all our vehicles (buses and vans) to ensure complete safety of your ward.</p>
+</details>
+
+<details class="faq-item">
+<summary>What areas are covered by your school transport service?</summary>
+<p>Our transport services currently cover all major routes from Zero Mile to Raja Bazar.</p>
+</details>
+
+</details>
+
+<!-- ORIGINAL CONTENT END -->
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../../js/include.js"></script>
+
+</body>
+</html>

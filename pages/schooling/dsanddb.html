@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Day School - TGS</title>
+
+<link rel="stylesheet" href="../../css/index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+    margin:0;
+    background:#e6e6e6;
+    font-family:Poppins, sans-serif;
+}
+
+/* MAIN WRAPPER */
+.page-container{
+    padding-top:150px;
+    padding-bottom:80px;
+    text-align:center;
+}
+
+/* SECTION TITLE */
+.section-title{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:20px;
+    position:relative;
+    display:inline-block;
+}
+
+.section-title:before,
+.section-title:after{
+    content:"";
+    display:inline-block;
+    width:120px;
+    height:4px;
+    background:#333;
+    margin:0 20px;
+    vertical-align:middle;
+}
+
+/* CONTENT BOX */
+.content-box{
+    max-width:900px;
+    margin:20px auto 60px;
+    background:#efefef;
+    border:1px solid #b6d17b;
+    padding:20px 25px;
+    text-align:left;
+    font-size:18px;
+    line-height:1.7;
+}
+
+/* BULLET STYLE */
+.content-box p{
+    margin-bottom:10px;
+}
+
+/* ===== MOBILE VIEW ONLY ===== */
+@media (max-width:768px){
+
+    /* 🔥 HEADER SIZE SMALL */
+    #header{
+        height:70px;
+        border-bottom:3px solid #d4af37;   /* underline */
+    }
+
+    #header *{
+        padding-top:5px !important;
+        padding-bottom:5px !important;
+    }
+
+    /* 🔥 PAGE GAP ADJUST */
+    .page-container{
+        padding-top:90px;   /* header ke hisaab se */
+    }
+
+    /* 🔥 REMOVE DIVIDER */
+    .section-title:before,
+    .section-title:after{
+        display:none;
+    }
+
+    /* 🔥 OPTIONAL: TEXT SIZE ADJUST */
+    .section-title{
+        font-size:20px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="page-container">
+
+    <!-- DAY SCHOOL -->
+    <h2 class="section-title">DAY SCHOOL</h2>
+
+    <div class="content-box">
+        <p>
+        At Trinity Global School, local residents can avail the day schooling facility right from Kindergarten I up to Grade XII.
+        </p>
+
+        <p>
+        To facilitate transportation, our Buses ply on all major routes across the city.
+        </p>
+    </div>
+
+
+    <!-- DAY BOARDING -->
+    <h2 class="section-title">DAY BOARDING – EXTENDED DAY SCHOOL</h2>
+
+    <div class="content-box">
+        <p>
+        Trinity Global School (TGS) endeavors to be the only medium of education for its students. These days most children require to enroll for extra classes (tuition) or other extra-curricular activities. This unfortunately results in children spending very little time with their parents/siblings.
+        </p>
+
+        <p>
+        Extended day school has been designed to ensure optimum utilization of the child’s time. Under this program, the students will spend an additional 3 to 4 hours in school wherein they:
+        </p>
+
+        <p>– Will be provided with a nutritious lunch from the school cafeteria.</p>
+        <p>– Will be provided separate lockers to facilitate dress change into their respective Sports/Hobbies Club.</p>
+        <p>– Will complete the various subject activity sheets that have been provided, thus eliminating the requirement of doing the same at home.</p>
+
+        <p>
+        This facility is provided for students from Grades III to XII.
+        </p>
+
+        <p>
+        As a Day Boarding School in Patna, we work towards the benefit of children ensuring they get to spend quality time with their parents/siblings on social activities or project assignments, thus cementing family bonds.
+        </p>
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../../js/include.js"></script>
+
+</body>
+</html>

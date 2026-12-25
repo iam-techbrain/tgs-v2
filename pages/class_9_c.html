@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admissions - TGS</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="../css/index.css">
+
+<style>
+
+/* =========================
+RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#e8e8e8;
+    font-family:"Poppins", Arial, sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+PAGE WRAPPER
+========================= */
+
+.page-container{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    gap:28px;
+
+    padding:140px 20px 80px;
+}
+
+/* =========================
+IMAGE
+========================= */
+
+.syllabus-image{
+    width:100%;
+    max-width:980px;
+
+    display:block;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.10);
+
+    border:1px solid #ececec;
+}
+
+/* =========================
+BUTTON ROW
+========================= */
+
+.button-row{
+    width:100%;
+    max-width:980px;
+
+    display:flex;
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+/* =========================
+CARD
+========================= */
+
+.syllabus-box{
+    flex:1;
+    min-width:280px;
+    max-width:470px;
+
+    background:#ffffff;
+
+    padding:22px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.10);
+
+    border:1px solid #ececec;
+
+    transition:0.35s ease;
+}
+
+.syllabus-box:hover{
+    transform:translateY(-6px);
+
+    box-shadow:
+    0 18px 45px rgba(0,0,0,0.15);
+}
+
+/* =========================
+DOWNLOAD BUTTON
+========================= */
+
+.download-btn{
+    width:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:12px;
+
+    padding:18px 20px;
+
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    border-radius:14px;
+
+    font-size:17px;
+    font-weight:400;
+
+    transition:0.35s ease;
+
+    box-shadow:
+    0 10px 25px rgba(0,198,251,0.25);
+}
+
+.download-btn:hover{
+    transform:translateY(-3px);
+
+    background:linear-gradient(135deg,#00c6fb,#4facfe);
+
+    box-shadow:
+    0 14px 30px rgba(0,198,251,0.35);
+}
+
+.download-btn i{
+    font-size:18px;
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    .page-container{
+        padding:120px 16px 60px;
+    }
+
+    .button-row{
+        flex-direction:column;
+        gap:16px;
+    }
+
+    .syllabus-box{
+        width:100%;
+        max-width:100%;
+
+        padding:18px;
+    }
+
+    .download-btn{
+        justify-content:flex-start;
+
+        text-align:left;
+
+        font-size:14px;
+
+        padding:14px 16px;
+
+        line-height:1.5;
+    }
+
+    .download-btn i{
+        flex-shrink:0;
+        font-size:16px;
+    }
+
+}
+
+/* =========================
+BUTTON ROW new
+========================= */
+
+.button-row{
+    width:100%;
+    max-width:980px;
+
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+}
+
+/* =========================
+CARD
+========================= */
+
+.syllabus-box{
+    flex:1 1 300px;
+
+    max-width:310px;
+
+    background:#ffffff;
+
+    padding:14px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 24px rgba(0,0,0,0.08);
+
+    border:1px solid #eeeeee;
+
+    transition:0.35s ease;
+
+    display:flex;
+}
+
+.syllabus-box:hover{
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 14px 35px rgba(0,0,0,0.12);
+}
+
+/* =========================
+DOWNLOAD BUTTON
+========================= */
+
+.download-btn{
+    width:100%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    padding:16px 18px;
+
+    background:
+    linear-gradient(135deg,#3b82f6,#06b6d4);
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    border-radius:14px;
+
+    font-size:15px;
+    font-weight:600;
+
+    line-height:1.5;
+
+    text-align:center;
+
+    transition:0.35s ease;
+
+    box-shadow:
+    0 8px 20px rgba(59,130,246,0.22);
+}
+
+.download-btn:hover{
+    transform:scale(1.02);
+
+    background:
+    linear-gradient(135deg,#2563eb,#0891b2);
+}
+
+.download-btn i{
+    font-size:16px;
+
+    flex-shrink:0;
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    .button-row{
+        flex-direction:column;
+    }
+
+    .syllabus-box{
+        max-width:100%;
+        width:100%;
+    }
+
+    .download-btn{
+        justify-content:flex-start;
+
+        text-align:left;
+
+        font-size:14px;
+
+        padding:15px 16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<div class="page-container">
+
+    <img src="/images/time-table2026.jpeg"
+    alt="Syllabus Icon"
+    class="syllabus-image">
+
+    <!-- BUTTON ROW -->
+
+    <div class="button-row">
+
+        <div class="syllabus-box">
+
+            <a href="/class_update/Homework/Grade-IX(IC-01)-HOLIDAYHOMEWORK2026-27.pdf"
+            target="_blank"
+            class="download-btn">
+
+                <i class="fa-solid fa-download"></i>
+                Grade-IX-IC 01 Summer Holiday Homework 2026-27
+            </a>
+
+        </div>
+
+        <div class="syllabus-box">
+
+            <a href="/class_update/Grade-09-A-IXIC1-UT-1EXAMSyllabus(2026-27).pdf"
+            target="_blank"
+            class="download-btn">
+
+                <i class="fa-solid fa-download"></i>
+
+                Grade-IX-IC 01 UT-1 Exam Syllabus (2026-27)
+            </a>
+
+        </div>
+
+        <div class="syllabus-box">
+
+            <a href="/images/noticeboard/class9.pdf"
+            target="_blank"
+            class="download-btn">
+
+                <i class="fa-solid fa-download"></i>
+
+                Grade-IX New Curriculum
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script src="../js/include.js"></script>
+
+</body>
+</html>
