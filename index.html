@@ -3967,9 +3967,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         return;
                     }
 
-                    /* 🔥 CLOSE ALL FIRST */
+                    /* 🔥 CLOSE ALL OTHER SUBMENUS (KEEP ANCESTORS OPEN) */
                     document.querySelectorAll(".has-submenu").forEach(function(item){
-                        item.classList.remove("open");
+                        if (!item.contains(parent)) {
+                            item.classList.remove("open");
+                        }
                     });
 
                     /* 🔥 OPEN CLICKED */

@@ -966,8 +966,9 @@
     background: #123f77;
     color: #fff;
     border: none;
-    padding: 12px 16px;
-    font-size: 18px;
+    padding: 8px 12px;
+    height: 40px;
+    font-size: 14px;
     line-height: 1;
     display: inline-flex;
     align-items: center;
@@ -981,4 +982,24 @@
     background: #0d3a6b;
     color: #fff;
     transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+    .home-icon-btn {
+        padding: 7px 10px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .panel-menu {
+        top: 68px;
+        right: 10px;
+        width: min(260px, calc(100vw - 20px));
+        max-height: calc(100vh - 80px);
+        max-height: calc(100dvh - 80px);
+        overflow-y: auto;
+        overflow-x: hidden;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+    }
 }

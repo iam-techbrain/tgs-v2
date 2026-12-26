@@ -90,7 +90,9 @@ function initMenu() {
                 }
 
                 document.querySelectorAll(".has-submenu").forEach(function(item) {
-                    item.classList.remove("open");
+                    if (!item.contains(parent)) {
+                        item.classList.remove("open");
+                    }
                 });
 
                 parent.classList.add("open");
