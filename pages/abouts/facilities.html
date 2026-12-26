@@ -13,77 +13,141 @@
 
 body{
     margin:0;
-    background:#e6e6e6;
-    font-family: Arial, sans-serif;
+    background:#f3f3f5;
+    color:#222;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* HERO */
+.facilities-hero{
+    background: linear-gradient(135deg, #0c2a44 0%, #123f77 100%);
+    color:#ffffff;
+    text-align:center;
+    padding:150px 20px 85px;
+}
+
+.facilities-badge{
+    display:inline-block;
+    background:rgba(255,255,255,0.14);
+    border:1px solid rgba(255,255,255,0.28);
+    color:#e6f0ff;
+    font-size:12px;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:20px;
+    margin-bottom:14px;
+}
+
+.facilities-hero h1{
+    font-size:34px;
+    font-weight:700;
+    margin:0 0 12px;
+    color:#ffffff;
+}
+
+.facilities-hero p{
+    font-size:16px;
+    max-width:680px;
+    margin:0 auto;
+    line-height:1.7;
+    color:#d8e6f5;
+}
+
+.facilities-line{
+    width:70px;
+    height:3px;
+    background:#4da3ff;
+    margin:20px auto 0;
+    border-radius:2px;
 }
 
 /* SECTION */
 .facilities{
-    max-width:1100px;
-    margin:130px auto 60px;
-    padding:0 20px;
+    max-width:1180px;
+    margin:-42px auto 0;
+    padding:0 20px 75px;
 }
 
 /* GRID */
 .facility-grid{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:40px;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:26px;
 }
 
 /* CARD */
 .facility-card{
-    position:relative;
+    background:#ffffff;
+    border:1px solid #e2e6ec;
+    border-top:4px solid #123f77;
+    border-radius:14px;
     overflow:hidden;
+    box-shadow:0 10px 26px rgba(12, 42, 68, 0.08);
+    transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.facility-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 16px 34px rgba(12, 42, 68, 0.14);
+    border-top-color:#4da3ff;
+}
+
+.facility-thumb{
+    width:100%;
+    aspect-ratio:16/10;
+    overflow:hidden;
+    background:#e9eef5;
 }
 
 /* IMAGE */
 .facility-card img{
     width:100%;
-    height:180px;
+    height:100%;
     object-fit:cover;
     display:block;
-    transition:0.4s;
+    transition:transform 0.35s ease;
 }
 
-/* DARK OVERLAY */
-.facility-card::after{
-    content:"";
-    position:absolute;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-    background:rgba(0,0,0,0.35);
-}
-
-/* TEXT */
-.facility-title{
-    position:absolute;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
-    color:#fff;
-    font-size:20px;
-    font-weight:600;
-    z-index:2;
-    text-align:center;
-}
-
-/* HOVER EFFECT */
 .facility-card:hover img{
-    transform:scale(1.1);
+    transform:scale(1.06);
+}
+
+/* CAPTION */
+.facility-name{
+    padding:15px 18px;
+    font-size:17px;
+    font-weight:700;
+    color:#12345a;
+    text-align:center;
+    background:#ffffff;
+}
+
+/* TABLET */
+@media (max-width:992px){
+    .facility-grid{
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+        gap:20px;
+    }
 }
 
 /* MOBILE */
-@media (max-width:768px){
-    .facility-grid{
-        grid-template-columns:1fr;
-        gap:20px;
+@media (max-width:600px){
+    .facilities-hero{
+        padding:130px 16px 70px;
     }
 
-    .facility-card img{
-        height:auto;
+    .facilities-hero h1{
+        font-size:26px;
+    }
+
+    .facilities{
+        padding:0 15px 55px;
+    }
+
+    .facility-grid{
+        grid-template-columns:1fr;
+        gap:18px;
     }
 }
 
@@ -95,68 +159,87 @@ body{
 
 <div id="header"></div>
 
+<section class="facilities-hero">
+    <span class="facilities-badge">Campus Infrastructure</span>
+    <h1>Our Campus &amp; Facilities</h1>
+    <p>Purpose-built learning spaces, modern laboratories, sports complex, state of the art auditorium, and safe residential amenities.</p>
+    <div class="facilities-line"></div>
+</section>
+
 <div class="facilities">
 
     <div class="facility-grid">
 
         <!-- 1 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/art-center.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/art-center.webp" alt="Art Center"></div>
+            <div class="facility-name">Art Center</div>
         </div>
 
         <!-- 2 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/music-room.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/music-room.webp" alt="Music Room"></div>
+            <div class="facility-name">Music Room</div>
         </div>
 
         <!-- 3 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/auditorium.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/auditorium.webp" alt="State of the Art Auditorium"></div>
+            <div class="facility-name">State of the Art Auditorium</div>
         </div>
 
         <!-- 4 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/library.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/library.webp" alt="Library"></div>
+            <div class="facility-name">Library</div>
         </div>
 
         <!-- 5 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/laboratory.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/laboratory.webp" alt="Science Laboratories"></div>
+            <div class="facility-name">Science Laboratories</div>
         </div>
 
         <!-- 6 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/computer-lab.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/computer-lab.webp" alt="Computer Lab"></div>
+            <div class="facility-name">Computer Lab</div>
         </div>
 
         <!-- 7 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/play-area.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/play-area.webp" alt="Play Area"></div>
+            <div class="facility-name">Play Area</div>
         </div>
 
         <!-- 8 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/sports.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/sports.webp" alt="Sports Complex"></div>
+            <div class="facility-name">Sports Complex</div>
         </div>
 
         <!-- 9 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/cafeteria.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/cafeteria.webp" alt="Cafeteria"></div>
+            <div class="facility-name">Cafeteria</div>
         </div>
 
         <!-- 10 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/infirmary.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/infirmary.webp" alt="In-House Infirmary"></div>
+            <div class="facility-name">In-House Infirmary</div>
         </div>
 
         <!-- 11 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/transport.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/transport.webp" alt="Transport Facility"></div>
+            <div class="facility-name">Transport Facility</div>
         </div>
 
         <!-- 12 -->
         <div class="facility-card">
-            <img src="../../assets/img/abouts/hostel.webp">
+            <div class="facility-thumb"><img src="../../assets/img/abouts/hostel.webp" alt="Residential Hostel"></div>
+            <div class="facility-name">Residential Hostel</div>
         </div>
 
     </div>

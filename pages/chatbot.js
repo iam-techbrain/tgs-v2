@@ -287,7 +287,7 @@
             let chatBox = document.getElementById("chatBox");
             chatBox.innerHTML = '';
 
-              addBotMessage("Hi, I am TBot, working for TGS admission team 👋", 0);
+            addBotMessage('Welcome to TGS. I’m your Admission Assistant “T-Assist”.', 0);
             addBotMessage("Admission of your child is an important decision and proper information helps you take the right decision:",0);
             addBotMessage("Let me assist you in the best possible manner. Select the below option:",0);
 

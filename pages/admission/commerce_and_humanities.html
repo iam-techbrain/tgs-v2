@@ -92,11 +92,26 @@ body{
     background:#12345a;
 }
 
-/* ===== CONTENT ===== */
+/* ===== CONTENT CARDS (UNIFORM WIDTH) ===== */
+.section-card{
+    max-width:960px;
+    width:calc(100% - 32px);
+    margin:24px auto;
+    background:#ffffff;
+    border:1px solid #e2e6ec;
+    border-radius:16px;
+    box-shadow:0 10px 26px rgba(12, 42, 68, 0.08);
+    padding:36px 32px;
+}
+
+.section-card .section-title{
+    margin-top:0;
+}
+
 .content{
-    max-width:900px;
+    max-width:100%;
     margin:0 auto;
-    padding:10px 20px;
+    padding:0;
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size:16px;
     line-height:1.8;
@@ -110,42 +125,78 @@ body{
 
 /* ===== FORM ===== */
 .form-box{
-    max-width:800px;
-    margin:40px auto;
-    background:#eef2ea;
-    padding:30px;
-    border:1px solid #b7d28b;
+    max-width:100%;
+    margin:0;
+    background:#f3f6fa;
+    padding:26px;
+    border:1px solid #d5e0ec;
+    border-radius:12px;
 }
 
 .form-box input{
     width:100%;
-    padding:14px;
-    margin-bottom:15px;
-    border-radius:30px;
-    border:1px solid #ccc;
+    padding:13px 16px;
+    margin-bottom:14px;
+    border-radius:10px;
+    border:1px solid #cbd5e1;
+    font-size:15px;
+    box-sizing:border-box;
+    outline:none;
+}
+
+.form-box input:focus{
+    border-color:#123f77;
+    box-shadow:0 0 0 3px rgba(18, 63, 119, 0.12);
 }
 
 .submit-btn{
-    background:#0c2a44;
+    background:#123f77;
     color:#fff;
     padding:12px 30px;
     border:none;
-    border-radius:25px;
-    float:right;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.info-box{
+    background:#f3f6fa;
+    border:1px solid #d5e0ec;
+    border-radius:12px;
+    padding:22px 26px;
+    margin-bottom:22px;
+    text-align:center;
 }
 
 .apply-btn{
     display:inline-block;
-    margin:30px auto;
-    padding:12px 30px;
-    background:#b30000;
+    margin:8px auto 0;
+    padding:12px 32px;
+    background:#a50d1e;
     color:#fff;
-    border-radius:25px;
+    font-weight:600;
+    border-radius:8px;
     text-decoration:none;
+    transition:background 0.2s ease, transform 0.2s ease;
+}
+
+.apply-btn:hover{
+    background:#840a17;
+    transform:translateY(-2px);
 }
 
 /* MOBILE */
 @media(max-width:768px){
+    .section-card{
+        width:calc(100% - 20px);
+        padding:24px 16px;
+        margin:16px auto;
+    }
+
+    .section-title:before,
+    .section-title:after{
+        width:45px;
+    }
+
     .swiper-slide img{
         max-width: 180px;
         height: 210px;
@@ -198,7 +249,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </section>
 
-<!-- ===== COMMERCE (UNCHANGED) ===== -->
+<!-- ===== COMMERCE ===== -->
+<section class="section-card">
 <h2 class="section-title">Commerce</h2>
 
 <div class="content">
@@ -231,9 +283,11 @@ At TGS, we ensure that students are nurtured and guided according to their inter
 Along with the CBSE curriculum, we equip students with the skills and guidance needed to prepare for competitive examinations such as CUET, CLAT, and more.
 </p>
 </div>
+</section>
 
 
-<!-- ===== HUMANITIES (UNCHANGED) ===== -->
+<!-- ===== HUMANITIES ===== -->
+<section class="section-card">
 <h2 class="section-title">Humanities</h2>
 
 <div class="content">
@@ -266,10 +320,12 @@ Below are the options available for the Humanities students of TGS.
 Along with the CBSE curriculum, we equip students with the skills and guidance needed to prepare for competitive examinations such as CUET, CLAT, and more.
 </p>
 </div>
+</section>
 
 
 
-<!-- ===== FORM (UNCHANGED) ===== -->
+<!-- ===== FORM ===== -->
+<section class="section-card">
 <h2 class="section-title">Check Course Structure & Fees</h2>
 
 <div class="form-box">
@@ -286,38 +342,42 @@ Along with the CBSE curriculum, we equip students with the skills and guidance n
   <button 
   type="submit" 
   style="
-    background-color:#2d5aa3;
+    background-color:#123f77;
     color:#fff;
     border:none;
-    border-radius:10px;
-    padding:12px 20px;
+    border-radius:8px;
+    padding:12px 24px;
     font-size:16px;
     font-weight:600;
     width:100%;
-    max-width:400px;
+    max-width:360px;
     display:block;
-    margin:10px auto;
-    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    margin:10px auto 0;
+    box-shadow:0 4px 12px rgba(18,63,119,0.22);
     cursor:pointer;
   "
 >
-  Submit
+  Download Fee Structure
 </button>
 </form>
 
 </div>
+</section>
 
-<!-- ===== ONLINE REG (UNCHANGED) ===== -->
+<!-- ===== ONLINE REG ===== -->
+<section class="section-card" style="margin-bottom:40px;">
 <h2 class="section-title">Online Registration</h2>
 
 <div class="content" style="text-align:center;">
+<div class="info-box">
 <p>
-Trinity Global School is now accepting admissions for the academic year 2026-2027
+<strong>Trinity Global School</strong> is now accepting admissions for the academic year <strong>2026-2027</strong>
 </p>
 
 <p>
 We have restructured our admission process by making it paperless in order to conserve nature and to make the procedure convenient. The Admission Forms are now available online. Please click on the below tab to fill the admission form with relevant details and documents.
 </p>
+</div>
 
 <!-- Old broken registration link (deprecated) -->
 <!-- <a href="https://tgs.schooldigitalised.in/online/registrations" 
@@ -332,6 +392,7 @@ We have restructured our admission process by making it paperless in order to co
    Apply Now
 </a>
 </div>
+</section>
 
 <div id="footer"></div>
 

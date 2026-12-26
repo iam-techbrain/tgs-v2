@@ -11,117 +11,165 @@
 
 body {
     margin: 0;
-    font-family: "Poppins", sans-serif;
-    background: #f4f7fb;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f3f3f5;
+    color: #222;
+}
+
+/* HERO */
+.values-hero {
+    background: linear-gradient(135deg, #0c2a44 0%, #123f77 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 150px 20px 85px;
+}
+
+.values-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #e6f0ff;
+    font-size: 12px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+}
+
+.values-hero h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+
+.values-hero p {
+    font-size: 16px;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.7;
+    color: #d8e6f5;
+}
+
+.values-line {
+    width: 70px;
+    height: 3px;
+    background: #4da3ff;
+    margin: 20px auto 0;
+    border-radius: 2px;
 }
 
 /* MAIN CONTAINER */
 .container {
-    display: flex;
-    justify-content: center;
+    max-width: 1180px;
+    margin: -42px auto 0;
+    padding: 0 20px 75px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
     align-items: stretch;
-    gap: 40px;
-    padding: 130px 60px;
-    flex-wrap: wrap;
 }
 
 /* CARD */
 .card {
-    flex: 1;
-    min-width: 300px;
-    max-width: 380px;
-    background: linear-gradient(180deg, #d1d5db, #ffffff);
-    border-radius: 12px;
-    padding: 50px 25px;
-    text-align: center;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-    transition: 0.3s;
+    background: #ffffff;
+    border: 1px solid #e2e6ec;
+    border-top: 4px solid #123f77;
+    border-radius: 16px;
+    padding: 34px 28px;
+    text-align: left;
+    box-shadow: 0 12px 28px rgba(12, 42, 68, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(12, 42, 68, 0.14);
+    border-top-color: #4da3ff;
 }
 
 /* ICON */
+.card-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+    background: #f3f6fa;
+    border: 1px solid #dce5f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+}
+
 .card img {
-    height: 60px;
-    margin-bottom: 20px;
+    height: 44px;
+    width: auto;
+    display: block;
+}
+
+.card-heading {
+    color: #12345a;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 16px;
 }
 
 /* TITLE */
 .card h5 {
-    color: #2f6fb6;
+    color: #12345a;
     font-size: 16px;
-    margin-bottom: 15px;
-    letter-spacing: 1px;
-    text-align: justify;
+    font-weight: 700;
+    margin: 18px 0 10px;
 }
 
 /* TEXT */
 .card p {
-    font-size: 14px;
-    color: #555;
-    line-height: 1.6;
-    text-align: justify;   /* ðŸ‘ˆ main change */
+    font-size: 15px;
+    color: #333;
+    line-height: 1.75;
+    margin: 0 0 14px;
+    text-align: left;
 }
 
 .card ul {
-    text-align: justify;
-    margin-top: 15px;
-    padding-left: 18px;
+    text-align: left;
+    margin: 10px 0 14px;
+    padding-left: 20px;
 }
 
 .card ul li {
     margin-bottom: 8px;
-    font-size: 14px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #333;
 }
 
 /* RESPONSIVE */
-@media (max-width: 900px) {
+@media (max-width: 992px) {
     .container {
-        flex-direction: column;
-        align-items: center;
+        grid-template-columns: 1fr;
+        max-width: 760px;
+        gap: 22px;
     }
 }
 
 @media (max-width: 768px) {
-    .card p,
-    .card ul li,
-    .card h5 {
-        text-align: justify;   /* 👈 justify remove */
+    .values-hero {
+        padding: 130px 16px 70px;
     }
-}
 
-@media (max-width: 768px) {
-    .card {
-        width: 100%;
-        max-width: 100%;
-        margin: 0 auto;   /* 👈 center fix */
+    .values-hero h1 {
+        font-size: 26px;
     }
-}
-
-/*mobile view */
-
-@media (max-width: 768px) {
 
     .container {
-        flex-direction: column;
-        align-items: center;
-        padding: 80px 20px;   /* reduce side spacing */
-        gap: 25px;
+        padding: 0 15px 55px;
     }
 
     .card {
-        width: 100%;
-        max-width: 95%;   /* keeps nice margin on sides */
-        margin: 0 auto;
-        padding: 30px 20px;
-    }
-
-    .card p,
-    .card ul li,
-    .card h5 {
-        text-align: justify;   /* better readability on mobile */
+        padding: 26px 20px;
     }
 }
 
@@ -133,26 +181,36 @@ body {
 
 <div id="header"></div>
 
+<section class="values-hero">
+    <span class="values-badge">Trinity Global School</span>
+    <h1>Vision, Mission &amp; Core Philosophy</h1>
+    <p>“In Pursuit of Happy Being” — nurturing curious minds, strong values, and confident global citizens.</p>
+    <div class="values-line"></div>
+</section>
+
 <div class="container">
 
-    <!-- ðŸ”µ VISION -->
+    <!-- VISION -->
     <div class="card">
-        <img src="../../assets/img/abouts/vision.webp">
-        <!-- <h2>VISION</h2> -->
+        <div class="card-icon">
+            <img src="../../assets/img/abouts/vision.webp" alt="Our Vision">
+        </div>
+        <h2 class="card-heading">Our Vision</h2>
         <p>
         To nurture and empower every child in a caring and inclusive learning environment where curiosity is encouraged, individuality is respected, and potential is fully realized.
         <strong>Trinity Global School</strong> envisions shaping happy and confident learners who are grounded in strong values, equipped with sound knowledge, and enriched with essential life skills.
         </p>
         <p>Our vision is to develop responsible global citizens who think critically, communicate effectively, act ethically, and adapt confidently to an ever-changing world.
              By fostering academic excellence, emotional well-being, creativity, and social responsibility, we aim to prepare our students not only for success in their chosen paths but also to make meaningful and positive contributions to society and the world at large.
-        
         </p>
     </div>
 
-    <!-- ðŸ”µ MISSION -->
+    <!-- MISSION -->
     <div class="card">
-        <img src="../../assets/img/abouts/mission.webp">
-        <!-- <h2>MISSION</h2> -->
+        <div class="card-icon">
+            <img src="../../assets/img/abouts/mission.webp" alt="Our Mission">
+        </div>
+        <h2 class="card-heading">Our Mission</h2>
 
         <p>
         At <strong>Trinity Global School,</strong> our mission is to nurture the holistic development of every child by imparting quality education, fostering strong values, and promoting physical well-being within a safe, secure, and healthy environment.
@@ -170,10 +228,12 @@ body {
         </p>
     </div>
 
-    <!-- ðŸ”µ VALUES / PHILOSOPHY -->
+    <!-- VALUES / PHILOSOPHY -->
     <div class="card">
-        <img src="../../assets/img/abouts/philosophy.webp">
-        <!-- <h2>VALUES</h2> -->
+        <div class="card-icon">
+            <img src="../../assets/img/abouts/philosophy.webp" alt="Core Philosophy">
+        </div>
+        <h2 class="card-heading">Core Philosophy</h2>
 
         <p>
         At <strong>Trinity Global School,</strong> we believe that strong reasoning and clear communication are the cornerstones of lifelong success. Mathematics is more than numbers, it is the art of logical thinking, problem-solving, and analytical reasoning.

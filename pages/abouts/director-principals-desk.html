@@ -11,26 +11,35 @@
 
 body{
     margin:0;
-    background:#e6e6e6;
-    font-family: Georgia, "Times New Roman", serif;
+    background:#f3f3f5;
+    color:#222;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 /* WRAPPER */
 .page-container{
-    padding:120px 20px 60px;
+    padding:140px 20px 60px;
 }
 
 /* SECTION */
 .section{
     max-width:1100px;
-    margin:0 auto 80px;
+    margin:0 auto 40px;
+    background:#ffffff;
+    border:1px solid #e2e6ec;
+    border-top:4px solid #123f77;
+    border-radius:16px;
+    padding:40px 36px;
+    box-shadow:0 10px 26px rgba(12, 42, 68, 0.08);
 }
 
 /* TITLE */
 .section-title{
     text-align:center;
-    font-size:28px;
-    margin-bottom:40px;
+    font-size:30px;
+    font-weight:700;
+    color:#12345a;
+    margin-bottom:32px;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -40,61 +49,108 @@ body{
 .section-title:before,
 .section-title:after{
     content:"";
-    width:120px;
-    height:4px;
-    background:#444;
+    width:100px;
+    height:3px;
+    background:#123f77;
+    border-radius:2px;
 }
 
 /* FLEX ROW */
 .row{
     display:flex;
-    gap:40px;
+    gap:36px;
     align-items:flex-start;
 }
 
 /* IMAGE */
 .profile-img{
-    width:300px;
-    height:300px;
+    width:280px;
+    height:310px;
     object-fit:cover;
+    object-position:top center;
+    border-radius:14px;
+    border:3px solid #e2e6ec;
+    box-shadow:0 10px 24px rgba(12, 42, 68, 0.12);
+    flex-shrink:0;
 }
 
 /* TEXT */
 .content{
     flex:1;
     font-size:16px;
-    line-height:1.9;
+    line-height:1.8;
     color:#333;
 }
 
 .content strong{
     font-size:18px;
+    color:#12345a;
+}
+
+.sub-heading{
+    display:inline-block;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:0.8px;
+    text-transform:uppercase;
+    color:#123f77;
+    background:#eef4fb;
+    border:1px solid #d5e2f2;
+    padding:4px 12px;
+    border-radius:20px;
+    margin:0 0 12px;
+}
+
+.intro-box{
+    padding-bottom:18px;
+    margin-bottom:20px;
+    border-bottom:1px solid #e2e6ec;
+}
+
+.thoughts-box{
+    background:#f3f6fa;
+    border-left:4px solid #123f77;
+    border-radius:0 12px 12px 0;
+    padding:20px 24px;
 }
 
 .quote{
     font-style:italic;
+    color:#2c3e50;
 }
 
 /* 🔥 RESPONSIVE START */
 @media (max-width: 992px){
 
+    .section{
+        padding:30px 24px;
+    }
+
     .row{
         flex-direction:column;   /* stack */
         align-items:center;
-        text-align:center;
+        text-align:left;
     }
 
     .profile-img{
-        width:260px;
-        height:260px;
+        width:240px;
+        height:270px;
     }
 
     .content{
-        text-align:center;
+        text-align:left;
     }
 }
 
 @media (max-width: 600px){
+
+    .page-container{
+        padding:125px 14px 40px;
+    }
+
+    .section{
+        padding:24px 16px;
+    }
 
     .section-title{
         font-size:22px;
@@ -103,17 +159,17 @@ body{
 
     .section-title:before,
     .section-title:after{
-        width:60px;   /* shorter lines */
+        width:45px;   /* shorter lines */
     }
 
     .profile-img{
-        width:220px;
-        height:220px;
+        width:210px;
+        height:240px;
     }
 
     .content{
         font-size:15px;
-        line-height:1.8;
+        line-height:1.75;
     }
 
 }
@@ -171,23 +227,29 @@ body{
 
     <div class="row">
 
-        <img src="../../assets/img/abouts/principal-santosh-sir.webp" class="profile-img">
+        <img src="../../assets/img/abouts/principal-santosh-sir.webp" class="profile-img" alt="Principal Mr. Santosh Kumar">
 
         <div class="content">
 
-            <p><strong>Meet Mr. Santosh Kumar, Our Respected Principal.</strong></p>
+            <div class="intro-box">
+                <span class="sub-heading">Introduction</span>
+                <p><strong>Meet Mr. Santosh Kumar, Our Respected Principal.</strong></p>
 
-            <p>
-            An Alumni of IIT Kharagpur, he has specialized in Chemical Science in the branch of Industrial Chemistry. He went on to do his MS from Ghent University, Belgium with the thesis "Quantum Mechanical Calculation" under the guidance of Prof (Dr) Patrick Bulltinck. Mr. Santosh personifies passion with perseverance and makes learning easy for students.
-            </p>
+                <p style="margin-bottom:0;">
+                An Alumni of IIT Kharagpur, he has specialized in Chemical Science in the branch of Industrial Chemistry. He went on to do his MS from Ghent University, Belgium with the thesis "Quantum Mechanical Calculation" under the guidance of Prof (Dr) Patrick Bulltinck. Mr. Santosh personifies passion with perseverance and makes learning easy for students.
+                </p>
+            </div>
 
-            <p class="quote">
-            “Thank you for choosing TGS for your child. I have been privileged to be a part of the school’s wonderful journey and strong pedagogical fundamentals.
-            </p>
+            <div class="thoughts-box">
+                <span class="sub-heading">Principal’s Thoughts</span>
+                <p class="quote">
+                “Thank you for choosing TGS for your child. I have been privileged to be a part of the school’s wonderful journey and strong pedagogical fundamentals.
+                </p>
 
-            <p class="quote">
-            We as educators, seek to provide an environment that enriches children with knowledge through academics and co-curricular activities. We sincerely aim at inculcating in them discipline, respect, values, and compassion. We want our children to be happy and enjoy their schooling journey, hence we have several sporting activities, designed to bring out every child’s potential and help them realize it to the fullest. Improving ourselves and adapting to the ever evolving and innovative education system is what we constantly strive to achieve. This helps us in creating an enabling and engaging environment for our students. We are sure that at TGS, your child will have a fulfilling schooling life giving them a strong and secure foundation to overcome challenges as well as take pride in the achievements.”
-            </p>
+                <p class="quote" style="margin-bottom:0;">
+                We as educators, seek to provide an environment that enriches children with knowledge through academics and co-curricular activities. We sincerely aim at inculcating in them discipline, respect, values, and compassion. We want our children to be happy and enjoy their schooling journey, hence we have several sporting activities, designed to bring out every child’s potential and help them realize it to the fullest. Improving ourselves and adapting to the ever evolving and innovative education system is what we constantly strive to achieve. This helps us in creating an enabling and engaging environment for our students. We are sure that at TGS, your child will have a fulfilling schooling life giving them a strong and secure foundation to overcome challenges as well as take pride in the achievements.”
+                </p>
+            </div>
 
         </div>
 

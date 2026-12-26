@@ -27,32 +27,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 /* ===== SECTION ===== */
 .registration-section{
-    background:#f3f3f3;
-    padding:40px 15px 50px;
+    max-width:75%;
+    margin:24px auto 40px;
+    background:#ffffff;
+    border:1px solid #e2e6ec;
+    border-radius:16px;
+    box-shadow:0 10px 26px rgba(12, 42, 68, 0.08);
+    padding:40px 30px;
+}
+
+@media (max-width: 768px){
+    .registration-section{
+        max-width:95%;
+        padding:24px 16px;
+    }
 }
 
 /* ===== TITLE ===== */
 .section-title{
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size:26px;
+    font-size:30px;
+    font-weight:700;
+    color:#12345a;
     margin-bottom:20px;
 }
 
 /* ===== INFO BOX ===== */
 .info-box{
-    max-width:900px;
+    max-width:100%;
     margin:0 auto 25px;
-    padding:20px 25px;
+    padding:24px 28px;
 
-    background:#efefe8;
-    border:1px solid #c8d6a3;
-    border-radius:4px;
+    background:#f3f6fa;
+    border:1px solid #d5e0ec;
+    border-radius:12px;
 }
 
 /* text */
 .info-box p{
-    font-size:14px;
-    line-height:1.6;
+    font-size:16px;
+    line-height:1.7;
     margin:0 0 10px;
     color:#333;
 }
@@ -626,9 +640,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div class="facility-title">Our Facilities</div>
 
-            <div class="row justify-content-center">
+            <div class="row justify-content-center g-4">
                 <!-- LEFT LIST -->
-                <div class="col-md-5 text-start">
+                <div class="col-md-6 text-start">
                     <ul class="facility-list">
                         <li>Ventilated Classrooms</li>
                         <li>Age-Specific Desks</li>
@@ -641,7 +655,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
 
                 <!-- RIGHT LIST -->
-                <div class="col-md-5 text-start">
+                <div class="col-md-6 text-start">
                     <ul class="facility-list">
                         <li>Modern Computer Labs</li>
                         <li>Own Transport Facility</li>

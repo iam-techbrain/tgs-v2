@@ -13,9 +13,11 @@ body{
 
 .discipline-card{
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    max-width: 75%;
-    margin: auto;
-    border: 5px solid #FD8549;
+    max-width: 100%;
+    margin: 0 auto 28px;
+    border: 3px solid #FD8549;
+    border-radius: 16px;
+    box-shadow: 0 10px 26px rgba(12, 42, 68, 0.08);
     padding: 2rem;
     background-color: #fff;
 }
@@ -96,11 +98,18 @@ body{
 .PageFirstSection{
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     max-width: 75%;
-    margin: auto;
-    padding: 1.5rem;
-    margin-top: 8rem;
+    margin: 130px auto 24px;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(12, 42, 68, 0.14);
     background-color: #18243E;
     color: #ffffff;
+}
+
+.FirstSectionImg img{
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
 }
 
 .ExpHeader h1{
@@ -232,13 +241,24 @@ body{
 }
 
 .PageSecondSection{
-    font-family: "Montserrat", sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     max-width: 75%;
-    margin: auto;
+    margin: 0 auto 24px;
     padding: 2rem;
-    margin-top: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(12, 42, 68, 0.14);
     background-color: #18243E;
     color: #ffffff;
+}
+
+.PageSecondSection .card{
+    border-radius: 14px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.PageSecondSection .card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18) !important;
 }
 
 .RankHeader{
@@ -277,15 +297,34 @@ body{
 /* Second Section  */
 
 .ApplyNowBtn{
+    display: inline-block;
     margin-top: 1.2rem;
-    padding: .5em;
-    border-radius: 10px;
-    background-color: #3670BB;
-    padding: 0.8em;
+    border-radius: 8px;
+    background-color: #123f77;
+    padding: 11px 26px;
     font-weight: 600;
-    font-size: 1.1em;
+    font-size: 16px;
     color: #fff;
+    text-decoration: none;
     border: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.ApplyNowBtn:hover{
+    background-color: #0d3a6b;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.PageThirdSection{
+    max-width: 75%;
+    width: 75%;
+    margin: 24px auto 32px !important;
+    background: #ffffff;
+    border: 1px solid #e2e6ec;
+    border-radius: 16px;
+    padding: 2rem !important;
+    box-shadow: 0 10px 26px rgba(12, 42, 68, 0.08);
 }
 
 
@@ -378,11 +417,13 @@ body{
 
 }
 .PageFourthSection{
-    font-family: "Montserrat", sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     max-width: 75%;
-    margin: auto;
+    width: 75%;
+    margin: 0 auto 28px;
     padding: 2rem;
-    margin-top: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(12, 42, 68, 0.14);
     background-color: #18243E;
     color: #ffffff;
 }
@@ -455,11 +496,12 @@ body{
 }
 
 .PageFifthSection{
-    font-family: "Montserrat", sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     max-width: 75%;
-    margin: auto;
+    margin: 0 auto 24px;
     padding: 2rem;
-    margin-top: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(12, 42, 68, 0.14);
     background-color: #18243E;
     color: #ffffff;
 }
@@ -645,12 +687,14 @@ body{
 }
 
 .pageSevensection{
-    font-family: "Montserrat", sans-serif;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     max-width: 75%;
-    margin: auto;
+    margin: 0 auto 24px;
     padding: 2rem;
-    margin-top: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(12, 42, 68, 0.14);
     background-color: #18243E;
+    color: #ffffff;
 }
 
 .detail-card{
@@ -746,11 +790,12 @@ body{
 
 .pageEightsection{
     max-width: 75%;
-    margin: auto;
+    margin: 24px auto;
 }
 
 .facility-title{
-    margin-top: 4rem;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
     color: #12345a;
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 30px;
@@ -759,20 +804,48 @@ body{
 }
 
 .facility-list{
-    margin-top: 1rem;
+    margin: 0;
+    padding: 22px 26px;
+    list-style: none;
+    background: #ffffff;
+    border: 1px solid #e2e6ec;
+    border-top: 4px solid #123f77;
+    border-radius: 14px;
+    box-shadow: 0 8px 22px rgba(12, 42, 68, 0.07);
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 16px !important;
-    line-height: 1.8;
+    line-height: 1.9;
     color: #333;
-    font-weight: 400;
+    font-weight: 500;
+    height: 100%;
+}
+
+.facility-list li{
+    padding: 4px 0;
+    border-bottom: 1px solid #f1f4f8;
+}
+
+.facility-list li:last-child{
+    border-bottom: none;
+}
+
+.facility-list li::before{
+    content: "✓";
+    color: #123f77;
+    font-weight: 700;
+    margin-right: 10px;
 }
 /* pageEightsection */
 
 /* Last Text  */
 .PunchLineText{
     text-align: center;
-    font-size: 4rem;
+    margin: 2.5rem 0 2rem;
+    color: #12345a;
+}
+
+.PunchLineText h1{
+    font-size: 30px;
     font-weight: 700;
-    margin: 4.5rem 0rem 3.5rem 0rem;
-    color: #000;
+    color: #12345a;
 }
