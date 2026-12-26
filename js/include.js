@@ -1,10 +1,27 @@
+// ================= SITE ROOT (WORKS AT / OR /v2/ SUBFOLDER) =================
+const _currentScriptSrc = document.currentScript ? document.currentScript.src : '';
+const siteRoot = _currentScriptSrc ? new URL('../', _currentScriptSrc).pathname : '/';
+const basePath = siteRoot + 'pages/';
+
+function prefixRootUrls(rootEl) {
+    if (siteRoot === '/' || !rootEl) return;
+    rootEl.querySelectorAll('[src^="/"], [href^="/"]').forEach(el => {
+        ['src', 'href'].forEach(attr => {
+            const val = el.getAttribute(attr);
+            if (val && val.startsWith('/') && !val.startsWith('//') && !val.startsWith(siteRoot)) {
+                el.setAttribute(attr, siteRoot + val.slice(1));
+            }
+        });
+    });
+}
+
 // ================= FAVICON (ALL PAGES) =================
 (function ensureFavicons() {
     if (document.querySelector('link[rel="icon"]')) return;
     const icons = [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
-        { rel: 'icon', type: 'image/webp', sizes: '260x260', href: '/images/tgs-logo-260x260px-1-1.webp' },
-        { rel: 'apple-touch-icon', href: '/images/tgs-logo-260x260px-1-1.webp' }
+        { rel: 'icon', type: 'image/x-icon', href: siteRoot + 'favicon.ico' },
+        { rel: 'icon', type: 'image/webp', sizes: '260x260', href: siteRoot + 'images/tgs-logo-260x260px-1-1.webp' },
+        { rel: 'apple-touch-icon', href: siteRoot + 'images/tgs-logo-260x260px-1-1.webp' }
     ];
     icons.forEach(cfg => {
         const link = document.createElement('link');
@@ -13,8 +30,7 @@
     });
 })();
 
-// ================= BASE PATH =================
-const basePath = '/pages/';
+prefixRootUrls(document.body);
 
 const headerEl = document.getElementById('header');
 const footerEl = document.getElementById('footer');
@@ -25,8 +41,14 @@ Promise.all([
     fetch(basePath + 'footer.html').then(res => res.text())
 ]).then(([headerData, footerData]) => {
 
-    if (headerEl) headerEl.innerHTML = headerData;
-    if (footerEl) footerEl.innerHTML = footerData;
+    if (headerEl) {
+        headerEl.innerHTML = headerData;
+        prefixRootUrls(headerEl);
+    }
+    if (footerEl) {
+        footerEl.innerHTML = footerData;
+        prefixRootUrls(footerEl);
+    }
 
     initMenu(); // after header inject
 });
@@ -55,9 +77,10 @@ fetch(basePath + 'chat-widget.html')
 .then(res => res.text())
 .then(data => {
     chatbotDiv.innerHTML = data;
+    prefixRootUrls(chatbotDiv);
 
     const chatbotScript = document.createElement("script");
-    chatbotScript.src = "/js/chatbot.js";
+    chatbotScript.src = siteRoot + "js/chatbot.js";
     chatbotScript.defer = true;
     document.body.appendChild(chatbotScript);
 });
@@ -66,7 +89,7 @@ fetch(basePath + 'chat-widget.html')
 // 🔥 CSS (non-blocking)
 const chatbotCSS = document.createElement("link");
 chatbotCSS.rel = "stylesheet";
-chatbotCSS.href = "/css/style.css";
+chatbotCSS.href = siteRoot + "css/style.css";
 chatbotCSS.media = "print";
 chatbotCSS.onload = () => chatbotCSS.media = "all";
 document.head.appendChild(chatbotCSS);
