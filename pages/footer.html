@@ -6,20 +6,23 @@
         <!-- CONTACTS -->
         <div class="footer-col">
             <h3>Contacts</h3>
-            <p>📍 New Transport Nagar, Near Zero Mile, Opp. NRL Petrol Pump, N.H.-30, Patna - 800030</p>
-            <p>✉ info@trinityglobalschool.com</p>
-            <p>📞 Call Us: 80 1010 1122</p>
+            <p class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>New Transport Nagar, Near Zero Mile, Opp. NRL Petrol Pump, N.H.-30, Patna, Bihar - 800007</span></p>
+            <p class="footer-contact-item"><i class="fa-solid fa-envelope"></i><a href="mailto:info@trinityglobalschool.com">info@trinityglobalschool.com</a></p>
+            <p class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+918010101122">Call Us: 80 1010 1122</a></p>
         </div>
 
         <!-- QUICK LINKS -->
-        <div class="footer-col">
+        <div class="footer-col footer-links">
             <h3>Quick Links</h3>
-            <p><a href="/pages/abouts/director-principals-desk.html">About Us</a></p>
-            <p><a href="/pages/admission/index.html">Admission</a></p>
-            <p><a href="/pages/abouts/values.html">Our Values</a></p>
-            <p><a href="/pages/gallery/gallery-2026-2027.html">Gallery</a></p>
-            <p><a href="/pages/notice-board/index.html">Notice Board</a></p>
-            <p><a href="/pages/abouts/facilities.html">Facilities</a></p>
+            <div class="footer-links-grid">
+                <p><a href="/index.html"><i class="fa-solid fa-angle-right"></i> Home</a></p>
+                <p><a href="/pages/abouts/director-principals-desk.html"><i class="fa-solid fa-angle-right"></i> About Us</a></p>
+                <p><a href="/pages/admission/index.html"><i class="fa-solid fa-angle-right"></i> Admission</a></p>
+                <p><a href="/pages/abouts/values.html"><i class="fa-solid fa-angle-right"></i> Our Values</a></p>
+                <p><a href="/pages/gallery/gallery-2026-2027.html"><i class="fa-solid fa-angle-right"></i> Gallery</a></p>
+                <p><a href="/pages/notice-board/index.html"><i class="fa-solid fa-angle-right"></i> Notice Board</a></p>
+                <p><a href="/pages/abouts/facilities.html"><i class="fa-solid fa-angle-right"></i> Facilities</a></p>
+            </div>
         </div>
 
         <!-- SOCIAL -->
@@ -52,7 +55,7 @@
         <!-- VIDEO -->
         <figure class="wp-block-embed video-col">
             <div class="wp-block-embed__wrapper">
-                <iframe width="250" height="200"
+                <iframe width="280" height="165"
                     src="https://www.youtube.com/embed/7He7YGRfomQ?feature=oembed&start=2203&wmode=opaque"
                     frameborder="0" allowfullscreen>
                 </iframe>
@@ -64,69 +67,190 @@
 
 <!-- FOOTER BOTTOM -->
 <div class="footer-bottom">
-    <img src="/images/logo1.webp" alt="logo">
-    <p>All Rights Reserved By Trinity Global School</p>
+    <img src="/images/logo1.webp" alt="Trinity Global School">
+    <p>© 2026 Trinity Global School. All Rights Reserved.</p>
 </div>
 
 <style>
+    /* FOOTER BASE */
+    #footer .footer {
+        background: linear-gradient(180deg, #072f4f 0%, #041d33 100%);
+        color: #cfe3f5;
+        padding: 50px 24px 40px;
+        border-top: 4px solid #1a5697;
+        font-family: Georgia, "Times New Roman", serif;
+        text-align: left;
+    }
+
     /* LAYOUT BALANCED */
-    .footer-container {
+    #footer .footer-container {
+        max-width: 1140px;
+        margin: 0 auto;
         display: flex;
         justify-content: space-between;
         align-items: flex-start;
-        gap: 30px;
+        gap: 32px;
         flex-wrap: wrap;
     }
 
-    .footer-col {
+    #footer .footer-col {
         flex: 1;
-        min-width: 200px;
+        width: auto;
+        min-width: 210px;
     }
 
-    /* REMOVE UNDERLINE */
-    .footer-col a {
+    #footer .footer-col h3 {
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 0 0 18px;
+        padding-bottom: 10px;
+        position: relative;
+        letter-spacing: 0.3px;
+    }
+
+    #footer .footer-col h3::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 40px;
+        height: 2px;
+        background: #4da3ff;
+        border-radius: 2px;
+    }
+
+    #footer .footer-col p {
+        margin: 9px 0;
+        font-size: 14px;
+        line-height: 1.65;
+        color: #b5cfe6;
+    }
+
+    #footer .footer-contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    #footer .footer-contact-item i {
+        color: #4da3ff;
+        margin-top: 4px;
+        font-size: 14px;
+        flex-shrink: 0;
+    }
+
+    /* LINKS */
+    #footer .footer-col a {
+        color: #b5cfe6;
         text-decoration: none;
+        transition: color 0.2s ease, transform 0.2s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+    }
+
+    #footer .footer-col a:visited {
+        color: #b5cfe6;
+    }
+
+    #footer .footer-col a:hover {
+        color: #ffffff;
+    }
+
+    #footer .footer-links-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2px 16px;
+    }
+
+    #footer .footer-links-grid p {
+        margin: 6px 0;
+    }
+
+    #footer .footer-links p a:hover {
+        transform: translateX(4px);
+    }
+
+    #footer .footer-links p a i {
+        font-size: 11px;
+        color: #4da3ff;
     }
 
     /* SOCIAL CENTER */
-    .social-col {
+    #footer .social-col {
         text-align: center;
     }
 
-    .social-row {
+    #footer .social-col h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    #footer .social-row {
         display: flex;
         justify-content: center;
         gap: 12px;
-        margin-top: 12px;
+        margin-top: 14px;
         flex-wrap: nowrap;
     }
 
-    /* 🔥 PERFECT CIRCLE FIX */
-    .social-row a {
-        width: 42px;
-        /* ✅ equal */
-        height: 42px;
-        /* ❌ was 60 → fixed */
-        background: #e5e5e5;
+    /* PERFECT CIRCLE FIX */
+    #footer .social-row a {
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.18);
         border-radius: 50%;
-
         display: flex;
         align-items: center;
         justify-content: center;
-
-        transition: all 0.3s ease;
+        transition: all 0.25s ease;
     }
 
-    /* ICON */
-    .social-row i {
+    #footer .social-row i {
         font-size: 16px;
-        color: #333;
-        transition: 0.3s;
+        color: #ffffff;
+        transition: 0.25s;
     }
 
-    /* 🔥 HOVER EFFECT (REFERENCE STYLE) */
-    .social-row a:hover {
-        transform: scale(1.1);
+    #footer .social-row a:hover {
+        transform: translateY(-3px) scale(1.06);
+        border-color: transparent;
+    }
+
+    /* VIDEO */
+    #footer .video-col {
+        margin: 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    #footer .video-col iframe {
+        display: block;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    /* FOOTER BOTTOM */
+    #footer .footer-bottom {
+        background: #021526;
+        text-align: center;
+        padding: 22px 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    #footer .footer-bottom img {
+        width: 72px;
+        margin-bottom: 10px;
+        opacity: 0.95;
+    }
+
+    #footer .footer-bottom p {
+        margin: 0;
+        font-size: 13px;
+        color: #8eb3d1;
     }
 
     /* YOUTUBE */

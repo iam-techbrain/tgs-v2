@@ -5,6 +5,7 @@
 <title>Admissions - TGS</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="../../css/index.css">
 
@@ -12,74 +13,183 @@
 
 body{
     margin:0;
-    background:#e6e6e6;
-    font-family: Georgia, "Times New Roman", serif;
+    background:#f3f3f5;
+    color:#222;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* HERO BANNER */
+.admission-hero{
+    background: linear-gradient(135deg, #0c2a44 0%, #123f77 100%);
+    color:#ffffff;
     text-align:center;
+    padding:155px 20px 85px;
 }
 
-/* WRAPPER */
-.page-container{
-    padding-top:140px;
-    padding-bottom:80px;
+.admission-badge{
+    display:inline-block;
+    background:rgba(255,255,255,0.14);
+    border:1px solid rgba(255,255,255,0.28);
+    color:#e6f0ff;
+    font-size:12px;
+    letter-spacing:1.6px;
+    text-transform:uppercase;
+    padding:6px 14px;
+    border-radius:20px;
+    margin-bottom:14px;
 }
 
-/* TITLE */
 .main-title{
-    font-size:28px;
-    margin-bottom:10px;
+    font-size:34px;
+    font-weight:700;
+    margin:0 0 14px;
+    color:#ffffff;
 }
 
 .subtitle{
-    font-size:14px;
-    max-width:600px;
-    margin:0 auto 30px;
-    line-height:1.6;
+    font-size:16px;
+    max-width:700px;
+    margin:0 auto;
+    line-height:1.75;
+    color:#d8e6f5;
 }
 
 .line{
-    width:60px;
+    width:70px;
     height:3px;
-    background:#8b1e1e;
-    margin:10px auto 40px;
+    background:#4da3ff;
+    margin:22px auto 0;
+    border-radius:2px;
 }
 
-/* IMAGE GRID */
+/* CARDS WRAPPER */
+.page-container{
+    max-width:1160px;
+    margin:-42px auto 0;
+    padding:0 20px 80px;
+}
+
+/* CARD GRID */
 .courses{
+    display:grid;
+    grid-template-columns:repeat(4, minmax(0, 1fr));
+    gap:24px;
+}
+
+.course-card{
+    background:#ffffff;
+    border-radius:14px;
+    overflow:hidden;
+    text-decoration:none;
+    color:#222;
+    border:1px solid #e2e6ec;
+    border-top:4px solid #123f77;
+    box-shadow:0 10px 26px rgba(12, 42, 68, 0.08);
     display:flex;
-    justify-content:center;
-    gap:40px;
-    flex-wrap:wrap;
+    flex-direction:column;
+    transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-/* IMAGE STYLE */
-.courses a{
-    display:block;
+.course-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 16px 34px rgba(12, 42, 68, 0.16);
+    border-top-color:#4da3ff;
 }
 
-.courses img{
-    width:180px;
-    height:180px;
+.course-thumb{
+    width:100%;
+    height:200px;
+    overflow:hidden;
+    background:#e9eef5;
+}
+
+.course-thumb img{
+    width:100%;
+    height:100%;
     object-fit:cover;
-    border-radius:4px;
-    transition:0.3s;
+    display:block;
+    transition:transform 0.35s ease;
 }
 
-.courses img:hover{
-    transform:scale(1.05);
+.course-card:hover .course-thumb img{
+    transform:scale(1.06);
+}
+
+.course-body{
+    padding:20px 18px 22px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    text-align:left;
+}
+
+.course-tag{
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    color:#123f77;
+    margin-bottom:6px;
+}
+
+.course-title{
+    font-size:19px;
+    font-weight:700;
+    color:#0c2a44;
+    margin:0 0 10px;
+    line-height:1.35;
+}
+
+.course-desc{
+    font-size:14px;
+    line-height:1.65;
+    color:#4a5568;
+    margin:0 0 18px;
+    flex:1;
+}
+
+.course-cta{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    font-size:14px;
+    font-weight:700;
+    color:#123f77;
+}
+
+.course-card:hover .course-cta{
+    color:#0c2a44;
+}
+
+/* TABLET */
+@media (max-width:1024px){
+    .courses{
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+    }
 }
 
 /* MOBILE */
-@media (max-width:768px){
+@media (max-width:600px){
+    .admission-hero{
+        padding:135px 16px 70px;
+    }
+
+    .main-title{
+        font-size:26px;
+    }
+
+    .subtitle{
+        font-size:15px;
+    }
 
     .courses{
-        gap:20px;
+        grid-template-columns:1fr;
+        gap:18px;
     }
 
-    .courses img{
-        width:140px;
-        height:140px;
+    .course-thumb{
+        height:190px;
     }
-
 }
 
 </style>
@@ -89,38 +199,79 @@ body{
 
 <div id="header"></div>
 
-<div class="page-container">
-
-    <h2 class="main-title">Welcome to Trinity Global School</h2>
-
+<section class="admission-hero">
+    <span class="admission-badge">Admissions 2027–2028</span>
+    <h1 class="main-title">Welcome to Trinity Global School</h1>
     <p class="subtitle">
-    “We are an academic residential school committed to nurturing students and scholars 
-    in a holistic learning environment that fosters knowledge, discipline, and excellence.”
+        “We are an academic residential school committed to nurturing students and scholars
+        in a holistic learning environment that fosters knowledge, discipline, and excellence.”
     </p>
-
     <div class="line"></div>
+</section>
 
-    <div class="courses">
+<div class="container pb-5" style="margin-top:-42px; position:relative; z-index:2;">
+
+    <div class="row g-4">
 
         <!-- 1 -->
-        <a href="mont_to_viii.html">
-            <img src="../../assets/img/admission/montessori.webp" alt="Montessori">
-        </a>
+        <div class="col-12 col-sm-6 col-lg-3">
+            <a href="mont_to_viii.html" class="course-card h-100">
+                <div class="course-thumb">
+                    <img src="../../assets/img/admission/montessori.webp" alt="KG-I to Class VIII">
+                </div>
+                <div class="course-body">
+                    <span class="course-tag">Foundational &amp; Middle Wing</span>
+                    <h2 class="course-title">KG-I to Class VIII</h2>
+                    <p class="course-desc">Holistic CBSE curriculum focused on numeracy, English proficiency, discipline, and activity-based learning.</p>
+                    <span class="course-cta">Explore Program <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
 
         <!-- 2 -->
-        <a href="grade8withjeeneet.html">
-            <img src="../../assets/img/admission/grade-8.webp" alt="Grade 8">
-        </a>
+        <div class="col-12 col-sm-6 col-lg-3">
+            <a href="grade8withjeeneet.html" class="course-card h-100">
+                <div class="course-thumb">
+                    <img src="../../assets/img/admission/grade-8.webp" alt="Grade VIII JEE &amp; NEET Foundation">
+                </div>
+                <div class="course-body">
+                    <span class="course-tag">Integrated Foundation</span>
+                    <h2 class="course-title">Grade VIII (JEE &amp; NEET)</h2>
+                    <p class="course-desc">Early conceptual clarity and analytical problem-solving designed alongside CBSE academics.</p>
+                    <span class="course-cta">Explore Program <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
 
         <!-- 3 -->
-        <a href="Grade_xi-xii_pcm&pcb.html">
-            <img src="../../assets/img/admission/grade-11.webp" alt="Grade 11">
-        </a>
+        <div class="col-12 col-sm-6 col-lg-3">
+            <a href="Grade_xi-xii_pcm&pcb.html" class="course-card h-100">
+                <div class="course-thumb">
+                    <img src="../../assets/img/admission/grade-11.webp" alt="Grade XI-XII PCM &amp; PCB">
+                </div>
+                <div class="course-body">
+                    <span class="course-tag">Senior Secondary Science</span>
+                    <h2 class="course-title">Grade XI–XII (PCM &amp; PCB)</h2>
+                    <p class="course-desc">Rigorous CBSE board preparation integrated with focused JEE and NEET coaching.</p>
+                    <span class="course-cta">Explore Program <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
 
         <!-- 4 -->
-        <a href="commerce_and_humanities.html">
-            <img src="../../assets/img/admission/commerce.webp" alt="Commerce">
-        </a>
+        <div class="col-12 col-sm-6 col-lg-3">
+            <a href="commerce_and_humanities.html" class="course-card h-100">
+                <div class="course-thumb">
+                    <img src="../../assets/img/admission/commerce.webp" alt="Commerce &amp; Humanities">
+                </div>
+                <div class="course-body">
+                    <span class="course-tag">Commerce &amp; Liberal Arts</span>
+                    <h2 class="course-title">Commerce &amp; Humanities</h2>
+                    <p class="course-desc">Strong academic foundation for CA, CLAT, CUET, management, and civil services careers.</p>
+                    <span class="course-cta">Explore Program <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
 
     </div>
 

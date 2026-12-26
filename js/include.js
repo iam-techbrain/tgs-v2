@@ -1,3 +1,18 @@
+// ================= FAVICON (ALL PAGES) =================
+(function ensureFavicons() {
+    if (document.querySelector('link[rel="icon"]')) return;
+    const icons = [
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/webp', sizes: '260x260', href: '/images/tgs-logo-260x260px-1-1.webp' },
+        { rel: 'apple-touch-icon', href: '/images/tgs-logo-260x260px-1-1.webp' }
+    ];
+    icons.forEach(cfg => {
+        const link = document.createElement('link');
+        Object.entries(cfg).forEach(([k, v]) => link.setAttribute(k, v));
+        document.head.appendChild(link);
+    });
+})();
+
 // ================= BASE PATH =================
 const basePath = '/pages/';
 

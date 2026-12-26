@@ -1385,7 +1385,7 @@
 
     /* ===== TITLE ===== */
     .section-title {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       font-size: 26px;
       margin-bottom: 20px;
     }
@@ -1481,14 +1481,13 @@
       margin-left: 20px;
     }
 
-    /* ===== TGS HOME PAGE STANDARDIZATION ===== */
+    /* ===== TGS HOME PAGE STANDARDIZATION (SCOPED, EXCLUDES HEADER/FOOTER) ===== */
     body {
-      font-family: Georgia, "Times New Roman", serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: #f3f3f5;
       color: #222;
     }
 
-    section,
     .admission-section,
     .curriculum-section,
     .pedagogy-section,
@@ -1497,29 +1496,28 @@
     .facilities-section,
     .life-section,
     .faq-section {
-      font-family: Georgia, "Times New Roman", serif !important;
-      background: #f3f3f5 !important;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f3f3f5;
       color: #222;
     }
 
-    h1, h2, h3,
     .admission-title,
     .section-title,
     .fac-title {
-      font-family: Georgia, "Times New Roman", serif !important;
-      color: #12345a !important;
-      font-weight: 700 !important;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #12345a;
+      font-weight: 700;
+      font-size: 30px;
     }
 
-    h2, .admission-title, .section-title, .fac-title {
-      font-size: 30px !important;
-    }
-
-    p, li, .admission-text, .fac-list li {
-      font-family: Georgia, "Times New Roman", serif !important;
-      font-size: 16px !important;
-      line-height: 1.8 !important;
-      color: #333 !important;
+    .admission-text,
+    .fac-list li,
+    .content p,
+    .content li {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #333;
     }
   </style>
 </head>
@@ -2173,7 +2171,13 @@
         </p>
       </div>
 
-      <a href="#" onclick="window.open('https://tgs.schooldigitalised.in/online/registrations','_blank')"
+      <!-- Old broken registration link (deprecated) -->
+      <!-- <a href="#" onclick="window.open('https://tgs.schooldigitalised.in/online/registrations','_blank')"
+        class="register-btn">
+        Online Registration
+      </a> -->
+      <!-- This is active registration link -->
+      <a href="https://manage.schooldigitalised.com/trinityglobalschool/tgs/onlineregistrationpayment" target="_blank"
         class="register-btn">
         Online Registration
       </a>
@@ -2430,7 +2434,7 @@
             <div class="contact-item">
               <i class="fa fa-map-marker-alt"></i>
               <span>
-                New Transport Nagar, N.H.-30, opp. NRL Petrol Pump, near Zero Mile, Patna, Bihar 800030
+                New Transport Nagar, Near Zero Mile, Opp. NRL Petrol Pump, N.H.-30, Patna, Bihar - 800007
               </span>
             </div>
 
